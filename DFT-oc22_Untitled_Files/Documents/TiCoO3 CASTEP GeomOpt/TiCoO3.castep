@@ -1,0 +1,2199 @@
+ Job started on host shilinhao
+ at Sat Apr  4 15:08:42 2026
+
+ +-------------------------------------------------+
+ |                                                 |
+ |      CCC   AA    SSS  TTTTT  EEEEE  PPPP        |
+ |     C     A  A  S       T    E      P   P       |
+ |     C     AAAA   SS     T    EEE    PPPP        |
+ |     C     A  A     S    T    E      P           |
+ |      CCC  A  A  SSS     T    EEEEE  P           |
+ |                                                 |
+ +-------------------------------------------------+
+ |                                                 |
+ | Materials Studio CASTEP version 2020            |
+ | Ab Initio Total Energy Program                  |
+ |                                                 |
+ | Authors:                                        |
+ | M. Segall, M. Probert, C. Pickard, P. Hasnip,   |
+ | S. Clark, K. Refson, J. R. Yates, M. Payne      |
+ |                                                 |
+ | Contributors:                                   |
+ | P. Lindan, P. Haynes, J. White, V. Milman,      |
+ | N. Govind, M. Gibson, P. Tulip, V. Cocula,      |
+ | B. Montanari, D. Quigley, M. Glover,            |
+ | L. Bernasconi, A. Perlov, M. Plummer,           |
+ | E. McNellis, J. Meyer, J. Gale, D. Jochym       |
+ | J. Aarons, B. Walker, R. Gillen, D. Jones       |
+ | T. Green, I. J. Bush, C. J. Armstrong,          |
+ | E. J. Higgins, E. L. Brown, M. S. McFly,        |
+ | J. Wilkins, B-C. Shih, P. J. P. Byrne,          |
+ | R. J. Maurer, J. C. Womack, J. Dziedzic,        |
+ | A. Bartok-Partay                                |
+ |                                                 |
+ | Copyright (c) 2000 - 2019                       |
+ |                                                 |
+ | Please cite                                     |
+ |                                                 |
+ |     "First principles methods using CASTEP"     |
+ |                                                 |
+ |         Zeitschrift fuer Kristallographie       |
+ |           220(5-6) pp. 567-570 (2005)           |
+ |                                                 |
+ | S. J. Clark, M. D. Segall, C. J. Pickard,       |
+ | P. J. Hasnip, M. J. Probert, K. Refson,         |
+ | M. C. Payne                                     |
+ |                                                 |
+ |       in all publications arising from          |
+ |              your use of CASTEP                 |
+ |                                                 |
+ +-------------------------------------------------+
+ |                                                 |
+ |              http://www.castep.org              |
+ |                                                 |
+ +-------------------------------------------------+
+ 
+ 
+ This version was compiled for x86_64-windows-msvc2015 on Oct 17 2019
+ Code version:    8433
+ Intel(R) Math Kernel Library Version 2019.0.4 
+ Fundamental constants values: CODATA 2014
+ 
+License checkout of MS_castep successful
+ 
+ 
+ Pseudo atomic calculation performed for O 2s2 2p4
+ 
+ Converged in 25 iterations to a total energy of -429.5981 eV
+ 
+ Pseudo atomic calculation performed for Ti 3s2 3p6 3d2 4s2
+ 
+ Converged in 34 iterations to a total energy of -1596.2525 eV
+ 
+ Pseudo atomic calculation performed for Co 3d7 4s2
+ 
+ Converged in 35 iterations to a total energy of -1034.8033 eV
+ Calculation parallelised over 8 processes.
+ Data is distributed by k-point(8-way)
+
+ ************************************ Title ************************************
+ CASTEP calculation from Materials Studio
+
+ ***************************** General Parameters ******************************
+  
+ output verbosity                               : normal  (1)
+ write checkpoint data to                       : TiCoO3.check
+ type of calculation                            : geometry optimization
+ stress calculation                             : on
+ density difference calculation                 : off
+ electron localisation func (ELF) calculation   : off
+ Hirshfeld analysis                             : off
+ molecular orbital projected DOS                : off
+ deltaSCF calculation                           : off
+ unlimited duration calculation
+ timing information                             : on
+ memory usage estimate                          : on
+ write extra output files                       : on
+ write final potential to formatted file        : off
+ write final density to formatted file          : off
+ write BibTeX reference list                    : on
+ write OTFG pseudopotential files               : on
+ write electrostatic potential file             : on
+ write bands file                               : on
+ checkpoint writing                             : both castep_bin and check files
+  
+ output         length unit                     : A
+ output           mass unit                     : amu
+ output           time unit                     : ps
+ output         charge unit                     : e
+ output           spin unit                     : hbar/2
+ output         energy unit                     : eV
+ output          force unit                     : eV/A
+ output       velocity unit                     : A/ps
+ output       pressure unit                     : GPa
+ output     inv_length unit                     : 1/A
+ output      frequency unit                     : cm-1
+ output force constant unit                     : eV/A**2
+ output         volume unit                     : A**3
+ output   IR intensity unit                     : (D/A)**2/amu
+ output         dipole unit                     : D
+ output         efield unit                     : eV/A/e
+ output        entropy unit                     : J/mol/K
+ output    efield chi2 unit                     : pm/V
+  
+ wavefunctions paging                           : none
+ random number generator seed                   : randomised (150843593)
+ data distribution                              : optimal for this architecture
+ optimization strategy                          : maximize speed(+++)
+
+ *********************** Exchange-Correlation Parameters ***********************
+  
+ using functional                               : Perdew Burke Ernzerhof
+ relativistic treatment                         : Koelling-Harmon
+ DFT+D: Semi-empirical dispersion correction    : off
+
+ ************************* Pseudopotential Parameters **************************
+  
+ pseudopotential representation                 : reciprocal space
+ <beta|phi> representation                      : reciprocal space
+ spin-orbit coupling                            : off
+
+ **************************** Basis Set Parameters *****************************
+  
+ plane wave basis set cut-off                   :   500.0000   eV
+ size of standard grid                          :     1.7500
+ size of   fine   grid                          :     2.1000
+ size of   fine   gmax                          :    24.0571   1/A
+ largest prime factor in FFT                    :          5
+ finite basis set correction                    : automatic
+ number of sample energies                      :          3
+           sample  spacing                      :     5.0000   eV
+
+ **************************** Electronic Parameters ****************************
+  
+ number of  electrons                           :  78.00    
+ net charge of system                           :  0.000    
+ treating system as non-spin-polarized
+ number of bands                                :         39
+
+ ********************* Electronic Minimization Parameters **********************
+  
+ Method: Treating system as non-metallic,
+         and number of  SD  steps               :          1
+         and number of  CG  steps               :          4
+  
+ total energy / atom convergence tol.           : 0.1000E-05   eV
+ eigen-energy convergence tolerance             : 0.2564E-06   eV
+ max force / atom convergence tol.              : ignored
+ convergence tolerance window                   :          3   cycles
+ max. number of SCF cycles                      :        100
+ periodic dipole correction                     : NONE
+
+ ************************** Density Mixing Parameters **************************
+  
+ density-mixing scheme                          : Pulay
+ max. length of mixing history                  :         20
+ charge density mixing amplitude                : 0.5000    
+ cut-off energy for mixing                      :  500.0       eV
+ charge density mixing g-vector                 :  1.500       1/A
+
+ ********************** Geometry Optimization Parameters ***********************
+  
+ optimization method                            : LBFGS
+ max. no. of LBFGS updates                      : unbounded
+ preconditioned LBFGS is activated
+ preconditioner type                            : EXP
+     stabilization constant                     :     0.1000
+     parameter A                                :     3.0000
+     nearest neighbor distance                  : automatic
+     cut-off distance                           : automatic
+     parameter mu                               : automatic
+ variable cell method                           : fixed basis quality
+ max. number of steps                           :        100
+ estimated bulk modulus                         :  500.0       GPa
+ estimated <frequency>                          :  1668.       cm-1
+ geom line minimiser                            : on
+ with line minimiser tolerance                  :     0.4000
+ total energy convergence tolerance             : 0.1000E-04   eV/atom
+        max ionic |force| tolerance             : 0.3000E-01   eV/A
+ max ionic |displacement| tolerance             : 0.1000E-02   A
+   max |stress component| tolerance             : 0.5000E-01   GPa
+ convergence tolerance window                   :          2   steps
+ backup results every                           :          5   steps
+ write geom trajectory file                     : on
+
+ *******************************************************************************
+  
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)                      Reciprocal Lattice(1/A)
+     2.9485601     0.0000000     4.6802497        1.420622275  -0.000000000   0.447496444
+    -1.4742801     2.5535280     4.6802497       -0.710311138   1.230294979   0.447496444
+    -1.4742801    -2.5535280     4.6802497       -0.710311138  -1.230294979   0.447496444
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.531613          alpha =   54.983962
+                    b =      5.531613          beta  =   54.983962
+                    c =      5.531613          gamma =   54.983962
+ 
+                       Current cell volume =           105.716041       A**3
+                                   density =             2.928570   AMU/A**3
+                                           =             4.863004     g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+                         Total number of ions in cell =   10
+                      Total number of species in cell =    3
+                        Max number of any one species =    6
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element    Atom        Fractional coordinates of atoms  x
+            x            Number           u          v          w      x
+            x----------------------------------------------------------x
+            x  O            1        -0.949539   0.773413   1.437722   x 
+            x  O            2         1.437722  -0.949539   0.773413   x 
+            x  O            3         0.773413   1.437722  -0.949539   x 
+            x  O            4         0.949539  -0.773413  -1.437722   x 
+            x  O            5        -1.437722   0.949539  -0.773413   x 
+            x  O            6        -0.773413  -1.437722   0.949539   x 
+            x  Ti           1        -1.855773   1.144227   1.144227   x 
+            x  Ti           2         1.855773  -1.144227  -1.144227   x 
+            x  Co           1        -0.644929   0.355071   0.355072   x 
+            x  Co           2         0.644929  -0.355072  -0.355072   x 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+                         No user defined ionic velocities
+ 
+                           -------------------------------
+                                   Details of Species
+                           -------------------------------
+ 
+                               Mass of species in AMU
+                                    O   15.9989996
+                                    Ti   47.9000015
+                                    Co   58.9329987
+ 
+                          Electric Quadrupole Moment (Barn)
+                                    O   -0.0255800 Isotope 17
+                                    Ti    0.3020000 Isotope 47
+                                    Co    0.4200000 Isotope 59
+ 
+                          Files used for pseudopotentials:
+                                    O O_00PBE.usp
+                                    Ti Ti_00PBE.usp
+                                    Co Co_00PBE.uspcc
+ 
+                           -------------------------------
+                              k-Points For BZ Sampling
+                           -------------------------------
+                       MP grid size for SCF calculation is 15 15  7
+                            with an offset of   0.000  0.000  0.000
+                       Number of kpoints used =           781
+ 
+                           -------------------------------
+                               Symmetry and Constraints
+                           -------------------------------
+ 
+                      Maximum deviation from symmetry = 0.392827E-14     ANG
+ 
+                      Number of symmetry operations   =           6
+         There are no ionic constraints specified or generated for this cell
+                      Point group of crystal =    17: S6, -3, -3
+                      Space group of crystal =   148: R-3, -R 3
+ 
+             Set iprint > 1 for details on symmetry rotations/translations
+ 
+                         Centre of mass is NOT constrained
+ 
+                         Number of cell constraints= 4
+                         Cell constraints are:  1 1 1 4 4 4
+ 
+                         External pressure/stress (GPa)
+                          0.00000   0.00000   0.00000
+                                    0.00000   0.00000
+                                              0.00000
+  
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Baseline code, static data and system overhead        0.0 MB         0.0 MB |
+| BLAS internal memory storage                          0.0 MB         0.0 MB |
+| Model and support data                              735.3 MB         0.0 MB |
+| Electronic energy minimisation requirements         349.6 MB         0.0 MB |
+| Force calculation requirements                       15.3 MB         0.0 MB |
+| Stress calculation requirements                      16.7 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process         1084.9 MB         0.0 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+Calculating finite basis set correction with  3 cut-off energies.
+Calculating total energy with cut-off of  490.000 eV.
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -6.13658426E+003                                          9.06  <-- SCF
+      1  -7.65555208E+003                    1.51896782E+002      82.28  <-- SCF
+      2  -7.91194343E+003                    2.56391346E+001     146.80  <-- SCF
+      3  -7.92633380E+003                    1.43903688E+000     216.22  <-- SCF
+      4  -7.92293652E+003                   -3.39727329E-001     302.00  <-- SCF
+      5  -7.91915692E+003                   -3.77960471E-001     381.48  <-- SCF
+      6  -7.91926323E+003                    1.06311011E-002     465.83  <-- SCF
+      7  -7.91929030E+003                    2.70678107E-003     550.20  <-- SCF
+      8  -7.91941712E+003                    1.26823510E-002     638.45  <-- SCF
+      9  -7.91943302E+003                    1.58957926E-003     722.52  <-- SCF
+     10  -7.91944816E+003                    1.51402857E-003     807.19  <-- SCF
+     11  -7.91945883E+003                    1.06766661E-003     887.92  <-- SCF
+     12  -7.91946685E+003                    8.02078144E-004     971.59  <-- SCF
+     13  -7.91947309E+003                    6.24039036E-004    1019.02  <-- SCF
+     14  -7.91947787E+003                    4.77390824E-004    1068.88  <-- SCF
+     15  -7.91948175E+003                    3.88219367E-004    1115.36  <-- SCF
+     16  -7.91948488E+003                    3.12645455E-004    1159.00  <-- SCF
+     17  -7.91948739E+003                    2.51612036E-004    1202.53  <-- SCF
+     18  -7.91948950E+003                    2.10997991E-004    1245.81  <-- SCF
+     19  -7.91949125E+003                    1.74661571E-004    1289.03  <-- SCF
+     20  -7.91949272E+003                    1.47276620E-004    1333.69  <-- SCF
+     21  -7.91949398E+003                    1.25655562E-004    1376.81  <-- SCF
+     22  -7.91949505E+003                    1.06785961E-004    1419.92  <-- SCF
+     23  -7.91949596E+003                    9.16189140E-005    1462.80  <-- SCF
+     24  -7.91949675E+003                    7.84662479E-005    1505.62  <-- SCF
+     25  -7.91949742E+003                    6.73759396E-005    1548.50  <-- SCF
+     26  -7.91949800E+003                    5.83512480E-005    1591.31  <-- SCF
+     27  -7.91949851E+003                    5.08924230E-005    1633.81  <-- SCF
+     28  -7.91949896E+003                    4.44024222E-005    1675.83  <-- SCF
+     29  -7.91949935E+003                    3.90968998E-005    1718.17  <-- SCF
+     30  -7.91949969E+003                    3.43581399E-005    1760.42  <-- SCF
+     31  -7.91950000E+003                    3.04960210E-005    1802.12  <-- SCF
+     32  -7.91950027E+003                    2.69954529E-005    1843.70  <-- SCF
+     33  -7.91950051E+003                    2.43664981E-005    1885.08  <-- SCF
+     34  -7.91950072E+003                    2.13865209E-005    1926.41  <-- SCF
+     35  -7.91950092E+003                    1.90505426E-005    1967.38  <-- SCF
+     36  -7.91950109E+003                    1.76520315E-005    2008.47  <-- SCF
+     37  -7.91950125E+003                    1.53739571E-005    2049.23  <-- SCF
+     38  -7.91950138E+003                    1.39598519E-005    2089.70  <-- SCF
+     39  -7.91950151E+003                    1.26626229E-005    2130.05  <-- SCF
+     40  -7.91950162E+003                    1.09943712E-005    2170.31  <-- SCF
+     41  -7.91950172E+003                    1.00715971E-005    2213.03  <-- SCF
+     42  -7.91950182E+003                    1.00171870E-005    2253.39  <-- SCF
+     43  -7.91950190E+003                    7.80889595E-006    2293.22  <-- SCF
+     44  -7.91950198E+003                    7.72761455E-006    2332.66  <-- SCF
+     45  -7.91950204E+003                    6.24012679E-006    2372.42  <-- SCF
+     46  -7.91950210E+003                    6.35716777E-006    2414.83  <-- SCF
+     47  -7.91950216E+003                    5.66107657E-006    2454.20  <-- SCF
+     48  -7.91950221E+003                    5.26869414E-006    2493.25  <-- SCF
+     49  -7.91950226E+003                    4.67789947E-006    2532.42  <-- SCF
+     50  -7.91950230E+003                    4.34017528E-006    2571.59  <-- SCF
+     51  -7.91950234E+003                    4.10303176E-006    2610.66  <-- SCF
+     52  -7.91950238E+003                    3.85010049E-006    2649.31  <-- SCF
+     53  -7.91950242E+003                    3.32271686E-006    2687.98  <-- SCF
+     54  -7.91950245E+003                    2.90749548E-006    2726.77  <-- SCF
+     55  -7.91950247E+003                    2.61295344E-006    2765.45  <-- SCF
+     56  -7.91950250E+003                    2.60018177E-006    2806.09  <-- SCF
+     57  -7.91950252E+003                    2.06992127E-006    2845.98  <-- SCF
+     58  -7.91950263E+003                    1.09588271E-005    2916.09  <-- SCF
+     59  -7.91950268E+003                    5.18338027E-006    2954.59  <-- SCF
+     60  -7.91950270E+003                    2.07885227E-006    2992.70  <-- SCF
+     61  -7.91950270E+003                    2.90061305E-007    3030.88  <-- SCF
+     62  -7.91950270E+003                   -7.28907240E-007    3069.08  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7919.502695724     eV
+(energy not corrected for finite basis set)
+ 
+Calculating total energy with cut-off of  495.000 eV.
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.91950181E+003                                       3080.38  <-- SCF
+      1  -7.91951822E+003                    1.64093307E-003    3147.00  <-- SCF
+      2  -7.91951957E+003                    1.34288153E-004    3230.09  <-- SCF
+      3  -7.91954208E+003                    2.25115299E-003    3311.45  <-- SCF
+      4  -7.91951133E+003                   -3.07522837E-003    3391.95  <-- SCF
+      5  -7.91951249E+003                    1.16041536E-004    3471.33  <-- SCF
+      6  -7.91951250E+003                    1.24435987E-006    3527.27  <-- SCF
+      7  -7.91951250E+003                    1.53882844E-007    3584.48  <-- SCF
+      8  -7.91951252E+003                    1.43438837E-006    3622.78  <-- SCF
+      9  -7.91951253E+003                    1.24400349E-006    3661.50  <-- SCF
+     10  -7.91951254E+003                    1.08937773E-006    3700.03  <-- SCF
+     11  -7.91951255E+003                    9.99506547E-007    3738.27  <-- SCF
+     12  -7.91951256E+003                    8.88349396E-007    3776.22  <-- SCF
+     13  -7.91951257E+003                    8.54448439E-007    3814.45  <-- SCF
+     14  -7.91951257E+003                    7.96974429E-007    3852.36  <-- SCF
+     15  -7.91951258E+003                    7.51477819E-007    3890.27  <-- SCF
+     16  -7.91951259E+003                    7.14818784E-007    3928.38  <-- SCF
+     17  -7.91951260E+003                    6.80235229E-007    3966.47  <-- SCF
+     18  -7.91951260E+003                    6.37785792E-007    4004.41  <-- SCF
+     19  -7.91951261E+003                    6.02638742E-007    4042.05  <-- SCF
+     20  -7.91951261E+003                    5.83338073E-007    4080.64  <-- SCF
+     21  -7.91951262E+003                    5.50196589E-007    4118.59  <-- SCF
+     22  -7.91951262E+003                    5.28695305E-007    4156.62  <-- SCF
+     23  -7.91951263E+003                    5.02733238E-007    4194.19  <-- SCF
+     24  -7.91951263E+003                    4.80283309E-007    4231.69  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7919.512634238     eV
+(energy not corrected for finite basis set)
+ 
+Calculating total energy with cut-off of  500.000 eV.
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.91951263E+003                                       4242.95  <-- SCF
+      1  -7.91952262E+003                    9.98243148E-004    4298.05  <-- SCF
+      2  -7.91952263E+003                    1.32403153E-006    4335.67  <-- SCF
+      3  -7.91952264E+003                    9.66534436E-007    4373.77  <-- SCF
+      4  -7.91952265E+003                    6.73409871E-007    4411.59  <-- SCF
+      5  -7.91952265E+003                    4.91937585E-007    4449.59  <-- SCF
+      6  -7.91952265E+003                    3.43513201E-007    4487.89  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7919.522654230     eV
+(energy not corrected for finite basis set)
+ 
+ For future reference: finite basis dEtot/dlog(Ecut) =      -0.986348eV
+ Total energy corrected for finite basis set =   -7919.522647 eV
+ 
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Model and support data                              742.2 MB         0.0 MB |
+| Electronic energy minimisation requirements         349.6 MB         0.0 MB |
+| Geometry minimisation requirements                  516.3 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process         1608.0 MB         0.0 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.30336             -0.75050             -0.69515         *
+ * O               2      0.49827              0.63797             -0.69515         *
+ * O               3     -0.80163              0.11253             -0.69515         *
+ * O               4     -0.30336              0.75050              0.69515         *
+ * O               5     -0.49827             -0.63797              0.69515         *
+ * O               6      0.80163             -0.11253              0.69515         *
+ * Ti              1      0.00000              0.00000              0.33150         *
+ * Ti              2      0.00000              0.00000             -0.33150         *
+ * Co              1      0.00000              0.00000             -1.17255         *
+ * Co              2     -0.00000              0.00000              1.17255         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x      6.410838     -0.000000      0.000000  *
+ *  y     -0.000000      6.410838     -0.000000  *
+ *  z      0.000000     -0.000000      9.205128  *
+ *                                               *
+ *  Pressure:   -7.3423                          *
+ *                                               *
+ *************************************************
+ EXP precond LBFGS => estimated nearest neighbor distance :  2.064       A
+ EXP precond LBFGS => estimated cutoff distance :  4.127       A
+ doing test perturbation to get energy scale for EXP preconditioner
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.9485601     0.0000000     4.6802497        1.420622275  -0.000000000   0.447496444
+    -1.4742801     2.5535280     4.6802497       -0.710311138   1.230294979   0.447496444
+    -1.4742801    -2.5535280     4.6802497       -0.710311138  -1.230294979   0.447496444
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.531613          alpha =   54.983962
+                    b =      5.531613          beta  =   54.983962
+                    c =      5.531613          gamma =   54.983962
+ 
+                Current cell volume =           105.716041 A**3
+                            density =             2.929168 amu/A**3
+                                    =             4.863997 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1         0.048213   0.775312   0.437696   x
+            x  O                 2         0.437696   0.048213   0.775312   x
+            x  O                 3         0.775312   0.437696   0.048213   x
+            x  O                 4         0.951787   0.224688   0.562304   x
+            x  O                 5         0.562304   0.951787   0.224688   x
+            x  O                 6         0.224688   0.562304   0.951787   x
+            x  Ti                1         0.143689   0.143689   0.143689   x
+            x  Ti                2         0.856311   0.856311   0.856311   x
+            x  Co                1         0.354845   0.354845   0.354845   x
+            x  Co                2         0.645155   0.645155   0.645155   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.91882047E+003                                       4544.84  <-- SCF
+      1  -7.91983835E+003                    1.01788609E-001    4600.55  <-- SCF
+      2  -7.91986569E+003                    2.73353455E-003    4694.73  <-- SCF
+      3  -7.91961114E+003                   -2.54552252E-002    4779.80  <-- SCF
+      4  -7.91953981E+003                   -7.13249454E-003    4862.25  <-- SCF
+      5  -7.91949230E+003                   -4.75135578E-003    4942.70  <-- SCF
+      6  -7.91949050E+003                   -1.79475200E-004    5025.98  <-- SCF
+      7  -7.91948987E+003                   -6.32276058E-005    5094.92  <-- SCF
+      8  -7.91949001E+003                    1.40956994E-005    5173.33  <-- SCF
+      9  -7.91949001E+003                   -7.37893306E-007    5223.98  <-- SCF
+     10  -7.91949002E+003                    1.01094953E-006    5265.77  <-- SCF
+     11  -7.91949002E+003                    8.29966339E-007    5306.39  <-- SCF
+     12  -7.91949003E+003                    5.29191205E-007    5345.06  <-- SCF
+     13  -7.91949003E+003                    4.28503645E-007    5383.91  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7919.490033215     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.36329             -0.82817             -0.73316         *
+ * O               2      0.53557              0.72870             -0.73316         *
+ * O               3     -0.89886              0.09946             -0.73316         *
+ * O               4     -0.36329              0.82817              0.73316         *
+ * O               5     -0.53557             -0.72870              0.73316         *
+ * O               6      0.89886             -0.09946              0.73316         *
+ * Ti              1      0.00000             -0.00000              0.40112         *
+ * Ti              2     -0.00000              0.00000             -0.40112         *
+ * Co              1     -0.00000              0.00000             -1.16204         *
+ * Co              2      0.00000             -0.00000              1.16204         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x      5.932506     -0.000000     -0.000000  *
+ *  y     -0.000000      5.932506      0.000000  *
+ *  z     -0.000000      0.000000      8.862744  *
+ *                                               *
+ *  Pressure:   -6.9093                          *
+ *                                               *
+ *************************************************
+ EXP precond LBFGS => estimated parameter mu :  1.186       eV/A**2
+ LBFGS: finished iteration     0 with enthalpy= -7.91952265E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   0.000000E+000 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   1.164200E+000 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   1.228265E-015 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   8.862744E+000 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          1 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.612959 |    -7919.522647 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         1 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.9359583     0.0000000     4.6515282        1.426719922  -0.000000000   0.450259575
+    -1.4679792     2.5426145     4.6515282       -0.713359961   1.235575697   0.450259575
+    -1.4679792    -2.5426145     4.6515282       -0.713359961  -1.235575697   0.450259575
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.500597          alpha =   55.063927
+                    b =      5.500597          beta  =   55.063927
+                    c =      5.500597          gamma =   55.063927
+ 
+                Current cell volume =           104.171114 A**3
+                            density =             2.972609 amu/A**3
+                                    =             4.936133 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.947565   0.742828   1.445439   x
+            x  O                 2         1.445439  -0.947565   0.742828   x
+            x  O                 3         0.742828   1.445439  -0.947565   x
+            x  O                 4         0.947565  -0.742828  -1.445439   x
+            x  O                 5        -1.445439   0.947565  -0.742828   x
+            x  O                 6        -0.742828  -1.445439   0.947565   x
+            x  Ti                1        -1.854486   1.145514   1.145514   x
+            x  Ti                2         1.854486  -1.145514  -1.145514   x
+            x  Co                1        -0.656338   0.343662   0.343662   x
+            x  Co                2         0.656338  -0.343662  -0.343662   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.75415132E+003                                       5441.34  <-- SCF
+      1  -8.05268774E+003                    2.98536424E+001    5506.39  <-- SCF
+      2  -8.06589575E+003                    1.32080069E+000    5577.33  <-- SCF
+      3  -7.98928320E+003                   -7.66125446E+000    5657.52  <-- SCF
+      4  -8.05668189E+003                    6.73986833E+000    5737.41  <-- SCF
+      5  -8.06503800E+003                    8.35611078E-001    5802.69  <-- SCF
+      6  -7.94710173E+003                   -1.17936272E+001    5902.30  <-- SCF
+      7  -7.95381002E+003                    6.70829211E-001    5966.44  <-- SCF
+      8  -7.92717807E+003                   -2.66319459E+000    6050.22  <-- SCF
+      9  -7.92178133E+003                   -5.39674500E-001    6133.91  <-- SCF
+     10  -7.91972124E+003                   -2.06008684E-001    6213.27  <-- SCF
+     11  -7.91986374E+003                    1.42497435E-002    6299.22  <-- SCF
+     12  -7.91976766E+003                   -9.60730040E-003    6380.23  <-- SCF
+     13  -7.91978092E+003                    1.32607124E-003    6450.86  <-- SCF
+     14  -7.91978806E+003                    7.13593714E-004    6532.98  <-- SCF
+     15  -7.91980311E+003                    1.50444890E-003    6619.62  <-- SCF
+     16  -7.91981253E+003                    9.42442530E-004    6691.55  <-- SCF
+     17  -7.91982027E+003                    7.73998436E-004    6767.36  <-- SCF
+     18  -7.91982631E+003                    6.03787671E-004    6810.81  <-- SCF
+     19  -7.91983069E+003                    4.38179176E-004    6854.05  <-- SCF
+     20  -7.91983427E+003                    3.58374576E-004    6897.42  <-- SCF
+     21  -7.91983766E+003                    3.38940015E-004    6971.88  <-- SCF
+     22  -7.91984031E+003                    2.64873521E-004    7015.14  <-- SCF
+     23  -7.91984211E+003                    1.79434950E-004    7057.62  <-- SCF
+     24  -7.91984350E+003                    1.39020391E-004    7099.52  <-- SCF
+     25  -7.91984472E+003                    1.22463999E-004    7141.61  <-- SCF
+     26  -7.91984570E+003                    9.77536033E-005    7183.11  <-- SCF
+     27  -7.91984646E+003                    7.57941640E-005    7228.22  <-- SCF
+     28  -7.91984710E+003                    6.41758971E-005    7270.30  <-- SCF
+     29  -7.91984766E+003                    5.64186067E-005    7311.09  <-- SCF
+     30  -7.91984815E+003                    4.84835510E-005    7351.59  <-- SCF
+     31  -7.91984855E+003                    4.07588190E-005    7392.03  <-- SCF
+     32  -7.91984891E+003                    3.58828392E-005    7432.11  <-- SCF
+     33  -7.91984924E+003                    3.27252380E-005    7471.86  <-- SCF
+     34  -7.91984954E+003                    2.96588685E-005    7511.72  <-- SCF
+     35  -7.91984981E+003                    2.73376741E-005    7550.98  <-- SCF
+     36  -7.91985005E+003                    2.40733904E-005    7590.33  <-- SCF
+     37  -7.91985028E+003                    2.29024869E-005    7631.27  <-- SCF
+     38  -7.91985049E+003                    2.11104494E-005    7670.75  <-- SCF
+     39  -7.91985068E+003                    1.90167498E-005    7709.53  <-- SCF
+     40  -7.91985083E+003                    1.44705009E-005    7751.08  <-- SCF
+     41  -7.91985097E+003                    1.46893402E-005    7789.48  <-- SCF
+     42  -7.91985110E+003                    1.31859097E-005    7828.23  <-- SCF
+     43  -7.91985122E+003                    1.16625683E-005    7866.06  <-- SCF
+     44  -7.91985133E+003                    1.06187342E-005    7904.20  <-- SCF
+     45  -7.91985142E+003                    9.37320231E-006    7942.25  <-- SCF
+     46  -7.91985150E+003                    8.31432849E-006    7980.41  <-- SCF
+     47  -7.91985158E+003                    7.35275816E-006    8018.62  <-- SCF
+     48  -7.91985164E+003                    6.67625858E-006    8056.55  <-- SCF
+     49  -7.91985170E+003                    5.93494115E-006    8094.22  <-- SCF
+     50  -7.91985176E+003                    5.31021195E-006    8131.83  <-- SCF
+     51  -7.91985181E+003                    4.86986841E-006    8169.50  <-- SCF
+     52  -7.91985185E+003                    4.19743565E-006    8207.28  <-- SCF
+     53  -7.91985189E+003                    3.73940969E-006    8244.77  <-- SCF
+     54  -7.91985192E+003                    3.38253951E-006    8282.47  <-- SCF
+     55  -7.91985195E+003                    3.01443238E-006    8319.84  <-- SCF
+     56  -7.91985198E+003                    2.79204785E-006    8357.33  <-- SCF
+     57  -7.91985200E+003                    2.56455088E-006    8395.09  <-- SCF
+     58  -7.91985203E+003                    2.31278357E-006    8432.94  <-- SCF
+     59  -7.91985205E+003                    2.14111096E-006    8470.28  <-- SCF
+     60  -7.91985207E+003                    1.88164930E-006    8507.88  <-- SCF
+     61  -7.91985208E+003                    1.73292391E-006    8545.45  <-- SCF
+     62  -7.91985210E+003                    1.59480702E-006    8582.98  <-- SCF
+     63  -7.91985211E+003                    1.46765577E-006    8620.39  <-- SCF
+     64  -7.91985213E+003                    1.35307140E-006    8657.97  <-- SCF
+     65  -7.91985214E+003                    1.26683548E-006    8695.56  <-- SCF
+     66  -7.91985215E+003                    1.18486962E-006    8733.14  <-- SCF
+     67  -7.91985216E+003                    1.12172880E-006    8770.91  <-- SCF
+     68  -7.91985217E+003                    1.05661845E-006    8808.78  <-- SCF
+     69  -7.91985218E+003                    1.01150452E-006    8846.56  <-- SCF
+     70  -7.91985219E+003                    1.02392678E-006    8884.36  <-- SCF
+     71  -7.91985220E+003                    8.33253419E-007    8922.88  <-- SCF
+     72  -7.91985221E+003                    8.20304790E-007    8960.27  <-- SCF
+     73  -7.91985222E+003                    7.87352014E-007    8997.67  <-- SCF
+     74  -7.91985223E+003                    7.76052881E-007    9035.09  <-- SCF
+     75  -7.91985223E+003                    6.52318641E-007    9072.52  <-- SCF
+     76  -7.91985224E+003                    7.30630362E-007    9109.94  <-- SCF
+     77  -7.91985225E+003                    5.91750591E-007    9147.03  <-- SCF
+     78  -7.91985225E+003                    6.08049253E-007    9184.52  <-- SCF
+     79  -7.91985226E+003                    5.50851190E-007    9221.73  <-- SCF
+     80  -7.91985226E+003                    5.72612644E-007    9258.95  <-- SCF
+     81  -7.91985227E+003                    4.69047903E-007    9296.34  <-- SCF
+     82  -7.91985227E+003                    4.58345057E-007    9333.20  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7919.852272617     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.06333              0.65962              0.81725         *
+ * O               2     -0.60291             -0.27496              0.81725         *
+ * O               3      0.53958             -0.38466              0.81725         *
+ * O               4     -0.06333             -0.65962             -0.81725         *
+ * O               5      0.60291              0.27496             -0.81725         *
+ * O               6     -0.53958              0.38466             -0.81725         *
+ * Ti              1     -0.00000              0.00000             -0.29093         *
+ * Ti              2      0.00000             -0.00000              0.29093         *
+ * Co              1      0.00000             -0.00000              0.00289         *
+ * Co              2     -0.00000              0.00000             -0.00289         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     10.704110     -0.000000     -0.000000  *
+ *  y     -0.000000     10.704110      0.000000  *
+ *  z     -0.000000      0.000000     12.609480  *
+ *                                               *
+ *  Pressure:  -11.3392                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.612959 |    -7919.522647 | <-- min LBFGS
+ | trial step |    1.000000 |   -0.331935 |    -7919.852220 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     1 with enthalpy= -7.91985222E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   3.295728E-002 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   1.052140E+000 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   1.592205E-001 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   1.260948E+001 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          2 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.615991 |    -7919.852220 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         2 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.9197982    -0.0000000     4.6201783        1.434616346  -0.000000000   0.453314779
+    -1.4598991     2.5286194     4.6201783       -0.717308173   1.242414200   0.453314779
+    -1.4598991    -2.5286194     4.6201783       -0.717308173  -1.242414200   0.453314779
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.465461          alpha =   55.117039
+                    b =      5.465461          beta  =   55.117039
+                    c =      5.465461          gamma =   55.117039
+ 
+                Current cell volume =           102.333138 A**3
+                            density =             3.025999 amu/A**3
+                                    =             5.024790 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940781   0.751838   1.440817   x
+            x  O                 2         1.440817  -0.940781   0.751838   x
+            x  O                 3         0.751838   1.440817  -0.940781   x
+            x  O                 4         0.940781  -0.751838  -1.440817   x
+            x  O                 5        -1.440817   0.940781  -0.751838   x
+            x  O                 6        -0.751838  -1.440817   0.940781   x
+            x  Ti                1        -1.855171   1.144829   1.144829   x
+            x  Ti                2         1.855171  -1.144829  -1.144829   x
+            x  Co                1        -0.658037   0.341963   0.341963   x
+            x  Co                2         0.658037  -0.341963  -0.341963   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.90214514E+003                                       9390.09  <-- SCF
+      1  -7.95092421E+003                    4.87790701E+000    9462.78  <-- SCF
+      2  -7.96024658E+003                    9.32237086E-001    9543.70  <-- SCF
+      3  -8.19560831E+003                    2.35361733E+001    9665.41  <-- SCF
+      4  -8.27051044E+003                    7.49021265E+000    9722.70  <-- SCF
+      5  -8.27309075E+003                    2.58031282E-001    9787.14  <-- SCF
+      6  -7.99641384E+003                   -2.76676910E+001    9846.77  <-- SCF
+      7  -7.99804866E+003                    1.63481929E-001    9926.09  <-- SCF
+      8  -7.92303855E+003                   -7.50101099E+000   10003.62  <-- SCF
+      9  -7.92643052E+003                    3.39197215E-001   10075.53  <-- SCF
+     10  -7.93124318E+003                    4.81265428E-001   10151.08  <-- SCF
+     11  -7.91985326E+003                   -1.13899126E+000   10233.75  <-- SCF
+     12  -7.92184552E+003                    1.99225823E-001   10322.58  <-- SCF
+     13  -7.92259964E+003                    7.54121551E-002   10400.45  <-- SCF
+     14  -7.92132780E+003                   -1.27184579E-001   10480.11  <-- SCF
+     15  -7.92049735E+003                   -8.30443639E-002   10560.59  <-- SCF
+     16  -7.92017869E+003                   -3.18664618E-002   10643.08  <-- SCF
+     17  -7.92011588E+003                   -6.28056159E-003   10725.53  <-- SCF
+     18  -7.92014617E+003                    3.02862691E-003   10810.59  <-- SCF
+     19  -7.92014080E+003                   -5.37295266E-004   10891.91  <-- SCF
+     20  -7.92014733E+003                    6.53111392E-004   10964.67  <-- SCF
+     21  -7.92015152E+003                    4.19221563E-004   11043.28  <-- SCF
+     22  -7.92015421E+003                    2.69345735E-004   11087.41  <-- SCF
+     23  -7.92015634E+003                    2.12921375E-004   11130.64  <-- SCF
+     24  -7.92015796E+003                    1.61354706E-004   11192.45  <-- SCF
+     25  -7.92015936E+003                    1.40110314E-004   11236.88  <-- SCF
+     26  -7.92016049E+003                    1.13146360E-004   11280.02  <-- SCF
+     27  -7.92016143E+003                    9.41583460E-005   11322.62  <-- SCF
+     28  -7.92016220E+003                    7.72873650E-005   11364.72  <-- SCF
+     29  -7.92016286E+003                    6.55861273E-005   11406.72  <-- SCF
+     30  -7.92016344E+003                    5.85709866E-005   11449.31  <-- SCF
+     31  -7.92016392E+003                    4.80838559E-005   11490.44  <-- SCF
+     32  -7.92016434E+003                    4.11028983E-005   11531.02  <-- SCF
+     33  -7.92016470E+003                    3.62670535E-005   11571.48  <-- SCF
+     34  -7.92016502E+003                    3.22156667E-005   11611.83  <-- SCF
+     35  -7.92016531E+003                    2.91327729E-005   11651.78  <-- SCF
+     36  -7.92016557E+003                    2.60687367E-005   11691.27  <-- SCF
+     37  -7.92016581E+003                    2.37556735E-005   11730.62  <-- SCF
+     38  -7.92016603E+003                    2.15812520E-005   11770.12  <-- SCF
+     39  -7.92016622E+003                    1.96480462E-005   11809.16  <-- SCF
+     40  -7.92016640E+003                    1.77732017E-005   11848.09  <-- SCF
+     41  -7.92016656E+003                    1.63247958E-005   11886.89  <-- SCF
+     42  -7.92016671E+003                    1.47912220E-005   11925.41  <-- SCF
+     43  -7.92016685E+003                    1.33603841E-005   11964.14  <-- SCF
+     44  -7.92016697E+003                    1.21141451E-005   12002.92  <-- SCF
+     45  -7.92016708E+003                    1.09434774E-005   12041.47  <-- SCF
+     46  -7.92016717E+003                    9.59163665E-006   12079.84  <-- SCF
+     47  -7.92016726E+003                    8.50127671E-006   12118.09  <-- SCF
+     48  -7.92016734E+003                    7.98505270E-006   12157.14  <-- SCF
+     49  -7.92016740E+003                    6.68798756E-006   12195.31  <-- SCF
+     50  -7.92016746E+003                    6.00136441E-006   12233.34  <-- SCF
+     51  -7.92016752E+003                    5.91478804E-006   12271.56  <-- SCF
+     52  -7.92016757E+003                    4.41442915E-006   12309.73  <-- SCF
+     53  -7.92016761E+003                    4.71317691E-006   12347.70  <-- SCF
+     54  -7.92016765E+003                    3.93651119E-006   12400.34  <-- SCF
+     55  -7.92016769E+003                    3.92411307E-006   12438.44  <-- SCF
+     56  -7.92016773E+003                    3.63054875E-006   12476.47  <-- SCF
+     57  -7.92016776E+003                    3.37044610E-006   12514.72  <-- SCF
+     58  -7.92016780E+003                    3.39163030E-006   12552.72  <-- SCF
+     59  -7.92016783E+003                    3.15422568E-006   12590.39  <-- SCF
+     60  -7.92016785E+003                    2.22730774E-006   12628.28  <-- SCF
+     61  -7.92016787E+003                    2.39799799E-006   12666.38  <-- SCF
+     62  -7.92016792E+003                    4.47110734E-006   12722.17  <-- SCF
+     63  -7.92016795E+003                    2.67320688E-006   12759.81  <-- SCF
+     64  -7.92016799E+003                    4.48927823E-006   12797.62  <-- SCF
+     65  -7.92016805E+003                    5.56785273E-006   12841.03  <-- SCF
+     66  -7.92016806E+003                    1.68472383E-006   12878.77  <-- SCF
+     67  -7.92016809E+003                    2.57914050E-006   12916.20  <-- SCF
+     68  -7.92016811E+003                    2.04281783E-006   12953.34  <-- SCF
+     69  -7.92016813E+003                    1.77122440E-006   12990.77  <-- SCF
+     70  -7.92016817E+003                    4.62217998E-006   13028.52  <-- SCF
+     71  -7.92016824E+003                    6.67881573E-006   13102.09  <-- SCF
+     72  -7.92016825E+003                    1.26027323E-006   13158.95  <-- SCF
+     73  -7.92016822E+003                   -3.04164611E-006   13196.48  <-- SCF
+     74  -7.92016824E+003                    1.29876691E-006   13234.22  <-- SCF
+     75  -7.92016825E+003                    1.65315558E-006   13272.55  <-- SCF
+     76  -7.92016831E+003                    6.06512054E-006   13310.95  <-- SCF
+     77  -7.92016825E+003                   -5.93841786E-006   13382.06  <-- SCF
+     78  -7.92016827E+003                    2.14253261E-006   13419.84  <-- SCF
+     79  -7.92016828E+003                    7.75235403E-007   13458.48  <-- SCF
+     80  -7.92016833E+003                    4.51678415E-006   13521.23  <-- SCF
+     81  -7.92016832E+003                   -6.41185632E-007   13562.14  <-- SCF
+     82  -7.92016833E+003                    1.00059579E-006   13610.03  <-- SCF
+     83  -7.92016835E+003                    1.58749999E-006   13647.36  <-- SCF
+     84  -7.92016836E+003                    1.33481342E-006   13685.27  <-- SCF
+     85  -7.92016837E+003                    1.17039401E-006   13722.36  <-- SCF
+     86  -7.92016838E+003                    1.09880014E-006   13759.28  <-- SCF
+     87  -7.92016839E+003                    9.42692088E-007   13796.64  <-- SCF
+     88  -7.92016840E+003                    9.19681293E-007   13834.05  <-- SCF
+     89  -7.92016841E+003                    9.20773325E-007   13871.36  <-- SCF
+     90  -7.92016842E+003                    8.43757503E-007   13908.47  <-- SCF
+     91  -7.92016843E+003                    7.38136616E-007   13945.48  <-- SCF
+     92  -7.92016843E+003                    6.55835882E-007   13982.70  <-- SCF
+     93  -7.92016844E+003                    7.40393999E-007   14020.02  <-- SCF
+     94  -7.92016845E+003                    6.53988553E-007   14057.31  <-- SCF
+     95  -7.92016845E+003                    6.04266427E-007   14094.70  <-- SCF
+     96  -7.92016846E+003                    4.35142151E-007   14133.48  <-- SCF
+     97  -7.92016846E+003                    3.68722756E-007   14170.34  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.168460947     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.01833              0.09454             -0.02518         *
+ * O               2     -0.09103             -0.03140             -0.02518         *
+ * O               3      0.07271             -0.06314             -0.02518         *
+ * O               4     -0.01833             -0.09454              0.02518         *
+ * O               5      0.09103              0.03140              0.02518         *
+ * O               6     -0.07271              0.06314              0.02518         *
+ * Ti              1     -0.00000              0.00000             -0.13259         *
+ * Ti              2      0.00000             -0.00000              0.13259         *
+ * Co              1      0.00000             -0.00000              0.25189         *
+ * Co              2     -0.00000              0.00000             -0.25189         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x      6.526534     -0.000000     -0.000000  *
+ *  y     -0.000000      6.526534      0.000000  *
+ *  z     -0.000000      0.000000      7.375905  *
+ *                                               *
+ *  Pressure:   -6.8097                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.615991 |    -7919.852220 | <-- min LBFGS
+ | trial step |    1.000000 |    0.094506 |    -7920.168473 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     2 with enthalpy= -7.92016847E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   3.162523E-002 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   2.518947E-001 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   6.350249E-002 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   7.375905E+000 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          3 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.250263 |    -7920.168473 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         3 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.9021553    -0.0000000     4.5877996        1.443337728  -0.000000000   0.456514075
+    -1.4510776     2.5133402     4.5877996       -0.721668864   1.249967139   0.456514075
+    -1.4510776    -2.5133402     4.5877996       -0.721668864  -1.249967139   0.456514075
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.428666          alpha =   55.158581
+                    b =      5.428666          beta  =   55.158581
+                    c =      5.428666          gamma =   55.158581
+ 
+                Current cell volume =           100.391656 A**3
+                            density =             3.084519 amu/A**3
+                                    =             5.121965 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.939512   0.753518   1.437114   x
+            x  O                 2         1.437114  -0.939512   0.753518   x
+            x  O                 3         0.753518   1.437114  -0.939512   x
+            x  O                 4         0.939512  -0.753518  -1.437114   x
+            x  O                 5        -1.437114   0.939512  -0.753518   x
+            x  O                 6        -0.753518  -1.437114   0.939512   x
+            x  Ti                1        -1.856442   1.143558   1.143558   x
+            x  Ti                2         1.856442  -1.143558  -1.143558   x
+            x  Co                1        -0.656372   0.343628   0.343628   x
+            x  Co                2         0.656372  -0.343628  -0.343628   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.91608456E+003                                      14226.98  <-- SCF
+      1  -7.92285287E+003                    6.76830703E-001   14280.69  <-- SCF
+      2  -7.92320922E+003                    3.56352678E-002   14371.73  <-- SCF
+      3  -7.92451631E+003                    1.30709306E-001   14451.02  <-- SCF
+      4  -7.92023965E+003                   -4.27666165E-001   14528.52  <-- SCF
+      5  -7.92041389E+003                    1.74240275E-002   14612.61  <-- SCF
+      6  -7.92023867E+003                   -1.75217988E-002   14691.91  <-- SCF
+      7  -7.92023663E+003                   -2.03865087E-004   14774.56  <-- SCF
+      8  -7.92022874E+003                   -7.89023659E-004   14854.95  <-- SCF
+      9  -7.92022899E+003                    2.50236619E-005   14938.47  <-- SCF
+     10  -7.92022903E+003                    3.94950885E-006   14996.03  <-- SCF
+     11  -7.92022904E+003                    1.27038830E-006   15036.86  <-- SCF
+     12  -7.92022906E+003                    1.12764047E-006   15076.62  <-- SCF
+     13  -7.92022907E+003                    9.82932092E-007   15114.52  <-- SCF
+     14  -7.92022907E+003                    7.83701285E-007   15152.20  <-- SCF
+     15  -7.92022908E+003                    6.65834631E-007   15189.70  <-- SCF
+     16  -7.92022909E+003                    6.31658655E-007   15227.02  <-- SCF
+     17  -7.92022909E+003                    4.99312980E-007   15264.27  <-- SCF
+     18  -7.92022910E+003                    4.60168875E-007   15302.11  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.229096504     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1     -0.06421             -0.16579             -0.09062         *
+ * O               2      0.17568              0.02729             -0.09062         *
+ * O               3     -0.11148              0.13850             -0.09062         *
+ * O               4      0.06421              0.16579              0.09062         *
+ * O               5     -0.17568             -0.02729              0.09062         *
+ * O               6      0.11148             -0.13850              0.09062         *
+ * Ti              1      0.00000             -0.00000              0.12542         *
+ * Ti              2     -0.00000              0.00000             -0.12542         *
+ * Co              1     -0.00000              0.00000             -0.08209         *
+ * Co              2      0.00000             -0.00000              0.08209         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x      2.169949     -0.000000     -0.000000  *
+ *  y     -0.000000      2.169949      0.000000  *
+ *  z     -0.000000      0.000000      3.934909  *
+ *                                               *
+ *  Pressure:   -2.7583                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.250263 |    -7920.168473 | <-- min LBFGS
+ | trial step |    1.000000 |    0.026847 |    -7920.229066 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     3 with enthalpy= -7.92022907E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   6.059327E-003 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   1.995521E-001 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   2.291535E-002 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   3.934909E+000 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          4 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.136410 |    -7920.229066 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         4 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8881781    -0.0000000     4.5569807        1.450322698  -0.000000000   0.459601490
+    -1.4440890     2.5012356     4.5569807       -0.725161349   1.256016300   0.459601490
+    -1.4440890    -2.5012356     4.5569807       -0.725161349  -1.256016300   0.459601490
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.395150          alpha =   55.240362
+                    b =      5.395150          beta  =   55.240362
+                    c =      5.395150          gamma =   55.240362
+ 
+                Current cell volume =            98.759072 A**3
+                            density =             3.135509 amu/A**3
+                                    =             5.206636 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940773   0.751604   1.439606   x
+            x  O                 2         1.439606  -0.940773   0.751604   x
+            x  O                 3         0.751604   1.439606  -0.940773   x
+            x  O                 4         0.940773  -0.751604  -1.439606   x
+            x  O                 5        -1.439606   0.940773  -0.751604   x
+            x  O                 6        -0.751604  -1.439606   0.940773   x
+            x  Ti                1        -1.856025   1.143975   1.143975   x
+            x  Ti                2         1.856025  -1.143975  -1.143975   x
+            x  Co                1        -0.657049   0.342951   0.342951   x
+            x  Co                2         0.657049  -0.342951  -0.342951   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.91883549E+003                                      15357.78  <-- SCF
+      1  -7.92116471E+003                    2.32922338E-001   15411.03  <-- SCF
+      2  -7.92123636E+003                    7.16421471E-003   15497.23  <-- SCF
+      3  -7.92079416E+003                   -4.42192802E-002   15571.73  <-- SCF
+      4  -7.92031496E+003                   -4.79206400E-002   15647.81  <-- SCF
+      5  -7.92025447E+003                   -6.04852401E-003   15719.70  <-- SCF
+      6  -7.92025065E+003                   -3.82160548E-004   15799.05  <-- SCF
+      7  -7.92024959E+003                   -1.05869990E-004   15863.03  <-- SCF
+      8  -7.92024970E+003                    1.13497961E-005   15937.31  <-- SCF
+      9  -7.92024970E+003                   -3.66876200E-007   15999.14  <-- SCF
+     10  -7.92024971E+003                    8.63532726E-007   16037.80  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.249708739     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.06381             -0.03491             -0.03850         *
+ * O               2     -0.00168              0.07272             -0.03850         *
+ * O               3     -0.06214             -0.03781             -0.03850         *
+ * O               4     -0.06381              0.03491              0.03850         *
+ * O               5      0.00168             -0.07272              0.03850         *
+ * O               6      0.06214              0.03781              0.03850         *
+ * Ti              1      0.00000             -0.00000              0.05388         *
+ * Ti              2     -0.00000              0.00000             -0.05388         *
+ * Co              1      0.00000             -0.00000              0.14110         *
+ * Co              2     -0.00000              0.00000             -0.14110         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -1.068318      0.000000      0.000000  *
+ *  y      0.000000     -1.068318     -0.000000  *
+ *  z      0.000000     -0.000000      0.466615  *
+ *                                               *
+ *  Pressure:    0.5567                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.136410 |    -7920.229066 | <-- min LBFGS
+ | trial step |    1.000000 |   -0.014806 |    -7920.249710 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     4 with enthalpy= -7.92024971E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   2.064436E-003 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   1.410962E-001 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   1.229561E-002 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   1.068318E+000 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          5 ...
+================================================================================
+
+Writing analysis data to TiCoO3.castep_bin
+
+Writing model to TiCoO3.check
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.056320 |    -7920.249710 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         5 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8891089    -0.0000000     4.5533649        1.449855406  -0.000000000   0.459966449
+    -1.4445545     2.5020417     4.5533649       -0.724927703   1.255611614   0.459966449
+    -1.4445545    -2.5020417     4.5533649       -0.724927703  -1.255611614   0.459966449
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.392595          alpha =   55.288109
+                    b =      5.392595          beta  =   55.288109
+                    c =      5.392595          gamma =   55.288109
+ 
+                Current cell volume =            98.744333 A**3
+                            density =             3.135977 amu/A**3
+                                    =             5.207413 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.939616   0.750067   1.439681   x
+            x  O                 2         1.439681  -0.939616   0.750067   x
+            x  O                 3         0.750067   1.439681  -0.939616   x
+            x  O                 4         0.939616  -0.750067  -1.439681   x
+            x  O                 5        -1.439681   0.939616  -0.750067   x
+            x  O                 6        -0.750067  -1.439681   0.939616   x
+            x  Ti                1        -1.855502   1.144498   1.144498   x
+            x  Ti                2         1.855502  -1.144498  -1.144498   x
+            x  Co                1        -0.656070   0.343930   0.343930   x
+            x  Co                2         0.656070  -0.343930  -0.343930   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.91945846E+003                                      16094.70  <-- SCF
+      1  -7.92051160E+003                    1.05313349E-001   16147.97  <-- SCF
+      2  -7.92056556E+003                    5.39602214E-003   16232.34  <-- SCF
+      3  -7.92072392E+003                    1.58357763E-002   16316.95  <-- SCF
+      4  -7.92026985E+003                   -4.54062005E-002   16396.47  <-- SCF
+      5  -7.92025786E+003                   -1.19909961E-003   16471.44  <-- SCF
+      6  -7.92025287E+003                   -4.99619690E-004   16552.59  <-- SCF
+      7  -7.92025224E+003                   -6.23044320E-005   16635.44  <-- SCF
+      8  -7.92025216E+003                   -8.34068901E-006   16713.77  <-- SCF
+      9  -7.92025219E+003                    2.95692140E-006   16762.86  <-- SCF
+     10  -7.92025221E+003                    1.54779765E-006   16802.23  <-- SCF
+     11  -7.92025221E+003                    7.74883509E-007   16841.19  <-- SCF
+     12  -7.92025222E+003                    4.73971639E-007   16879.58  <-- SCF
+     13  -7.92025222E+003                    5.23006527E-007   16917.94  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.252222969     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1     -0.03783              0.02827              0.01458         *
+ * O               2     -0.00556             -0.04690              0.01458         *
+ * O               3      0.04340              0.01863              0.01458         *
+ * O               4      0.03783             -0.02827             -0.01458         *
+ * O               5      0.00556              0.04690             -0.01458         *
+ * O               6     -0.04340             -0.01863             -0.01458         *
+ * Ti              1      0.00000             -0.00000              0.00133         *
+ * Ti              2     -0.00000              0.00000             -0.00133         *
+ * Co              1     -0.00000              0.00000             -0.08646         *
+ * Co              2      0.00000             -0.00000              0.08646         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.636215      0.000000      0.000000  *
+ *  y      0.000000     -0.636215     -0.000000  *
+ *  z      0.000000     -0.000000      0.920090  *
+ *                                               *
+ *  Pressure:    0.1174                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.056320 |    -7920.249710 | <-- min LBFGS
+ | trial step |    1.000000 |   -0.024210 |    -7920.252204 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     5 with enthalpy= -7.92025220E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   2.493251E-004 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   8.646220E-002 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   1.337094E-002 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   9.200895E-001 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          6 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.032992 |    -7920.252204 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         6 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8907714    -0.0000000     4.5527046        1.449021593  -0.000000000   0.460033163
+    -1.4453857     2.5034815     4.5527046       -0.724510797   1.254889511   0.460033163
+    -1.4453857    -2.5034815     4.5527046       -0.724510797  -1.254889511   0.460033163
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.392929          alpha =   55.318935
+                    b =      5.392929          beta  =   55.318935
+                    c =      5.392929          gamma =   55.318935
+ 
+                Current cell volume =            98.843670 A**3
+                            density =             3.132826 amu/A**3
+                                    =             5.202180 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940082   0.750717   1.439477   x
+            x  O                 2         1.439477  -0.940082   0.750717   x
+            x  O                 3         0.750717   1.439477  -0.940082   x
+            x  O                 4         0.940082  -0.750717  -1.439477   x
+            x  O                 5        -1.439477   0.940082  -0.750717   x
+            x  O                 6        -0.750717  -1.439477   0.940082   x
+            x  Ti                1        -1.855491   1.144509   1.144509   x
+            x  Ti                2         1.855491  -1.144509  -1.144509   x
+            x  Co                1        -0.656379   0.343621   0.343621   x
+            x  Co                2         0.656379  -0.343621  -0.343621   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.92017413E+003                                      16974.31  <-- SCF
+      1  -7.92027311E+003                    9.89816651E-003   17028.33  <-- SCF
+      2  -7.92027600E+003                    2.89243342E-004   17116.81  <-- SCF
+      3  -7.92026365E+003                   -1.23546488E-003   17196.42  <-- SCF
+      4  -7.92025789E+003                   -5.75895909E-004   17276.19  <-- SCF
+      5  -7.92025443E+003                   -3.45887469E-004   17352.17  <-- SCF
+      6  -7.92025355E+003                   -8.83393805E-005   17427.31  <-- SCF
+      7  -7.92025356E+003                    1.32180369E-006   17490.59  <-- SCF
+      8  -7.92025357E+003                    5.99639365E-007   17530.27  <-- SCF
+      9  -7.92025357E+003                    4.73123071E-007   17567.30  <-- SCF
+     10  -7.92025357E+003                    2.56406287E-007   17604.55  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.253574276     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1     -0.00507              0.00347              0.00324         *
+ * O               2     -0.00047             -0.00613              0.00324         *
+ * O               3      0.00554              0.00266              0.00324         *
+ * O               4      0.00507             -0.00347             -0.00324         *
+ * O               5      0.00047              0.00613             -0.00324         *
+ * O               6     -0.00554             -0.00266             -0.00324         *
+ * Ti              1     -0.00000              0.00000             -0.00539         *
+ * Ti              2      0.00000             -0.00000              0.00539         *
+ * Co              1     -0.00000              0.00000             -0.00771         *
+ * Co              2      0.00000             -0.00000              0.00771         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.453618      0.000000      0.000000  *
+ *  y      0.000000     -0.453618     -0.000000  *
+ *  z      0.000000     -0.000000      0.861106  *
+ *                                               *
+ *  Pressure:    0.0154                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.032992 |    -7920.252204 | <-- min LBFGS
+ | trial step |    1.000000 |    0.009019 |    -7920.253565 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     6 with enthalpy= -7.92025356E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   1.361353E-004 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   7.710686E-003 |   3.000000E-002 |       eV/A | Yes | <-- LBFGS
+ |  |dR|max  |   4.217468E-003 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   8.611057E-001 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          7 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.022810 |    -7920.253565 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         7 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8923561    -0.0000000     4.5479931        1.448227706  -0.000000000   0.460509740
+    -1.4461780     2.5048538     4.5479931       -0.724113853   1.254201984   0.460509740
+    -1.4461780    -2.5048538     4.5479931       -0.724113853  -1.254201984   0.460509740
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.389802          alpha =   55.386728
+                    b =      5.389802          beta  =   55.386728
+                    c =      5.389802          gamma =   55.386728
+ 
+                Current cell volume =            98.849663 A**3
+                            density =             3.132636 amu/A**3
+                                    =             5.201864 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940272   0.750936   1.439424   x
+            x  O                 2         1.439424  -0.940272   0.750936   x
+            x  O                 3         0.750936   1.439424  -0.940272   x
+            x  O                 4         0.940272  -0.750936  -1.439424   x
+            x  O                 5        -1.439424   0.940272  -0.750936   x
+            x  O                 6        -0.750936  -1.439424   0.940272   x
+            x  Ti                1        -1.855496   1.144504   1.144504   x
+            x  Ti                2         1.855496  -1.144504  -1.144504   x
+            x  Co                1        -0.656452   0.343548   0.343548   x
+            x  Co                2         0.656452  -0.343548  -0.343548   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.92024264E+003                                      17660.94  <-- SCF
+      1  -7.92025669E+003                    1.40467398E-003   17715.59  <-- SCF
+      2  -7.92025710E+003                    4.17273680E-005   17805.55  <-- SCF
+      3  -7.92025612E+003                   -9.85115095E-005   17885.55  <-- SCF
+      4  -7.92025475E+003                   -1.36549117E-004   17966.17  <-- SCF
+      5  -7.92025437E+003                   -3.82907479E-005   18041.09  <-- SCF
+      6  -7.92025429E+003                   -7.59563995E-006   18114.25  <-- SCF
+      7  -7.92025430E+003                    2.79362171E-007   18151.44  <-- SCF
+      8  -7.92025430E+003                    3.07165689E-007   18188.47  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.254299513     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.00918             -0.00534             -0.00071         *
+ * O               2      0.00003              0.01062             -0.00071         *
+ * O               3     -0.00921             -0.00528             -0.00071         *
+ * O               4     -0.00918              0.00534              0.00071         *
+ * O               5     -0.00003             -0.01062              0.00071         *
+ * O               6      0.00921              0.00528              0.00071         *
+ * Ti              1     -0.00000              0.00000             -0.00780         *
+ * Ti              2      0.00000             -0.00000              0.00780         *
+ * Co              1      0.00000             -0.00000              0.02320         *
+ * Co              2     -0.00000              0.00000             -0.02320         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.372574      0.000000      0.000000  *
+ *  y      0.000000     -0.372574     -0.000000  *
+ *  z      0.000000     -0.000000      0.650904  *
+ *                                               *
+ *  Pressure:    0.0314                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.022810 |    -7920.253565 | <-- min LBFGS
+ | trial step |    1.000000 |    0.013999 |    -7920.254298 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: improving iteration         7 with line minimization (lambda=  2.588869)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8948739    -0.0000000     4.5405070        1.446968111  -0.000000000   0.461268992
+    -1.4474369     2.5070343     4.5405070       -0.723484055   1.253111143   0.461268992
+    -1.4474369    -2.5070343     4.5405070       -0.723484055  -1.253111143   0.461268992
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.384840          alpha =   55.494584
+                    b =      5.384840          beta  =   55.494584
+                    c =      5.384840          gamma =   55.494584
+ 
+                Current cell volume =            98.858846 A**3
+                            density =             3.132345 amu/A**3
+                                    =             5.201381 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940574   0.751283   1.439340   x
+            x  O                 2         1.439340  -0.940574   0.751283   x
+            x  O                 3         0.751283   1.439340  -0.940574   x
+            x  O                 4         0.940574  -0.751283  -1.439340   x
+            x  O                 5        -1.439340   0.940574  -0.751283   x
+            x  O                 6        -0.751283  -1.439340   0.940574   x
+            x  Ti                1        -1.855505   1.144495   1.144495   x
+            x  Ti                2         1.855505  -1.144495  -1.144495   x
+            x  Co                1        -0.656569   0.343431   0.343431   x
+            x  Co                2         0.656569  -0.343431  -0.343431   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.92022568E+003                                      18245.27  <-- SCF
+      1  -7.92026087E+003                    3.51971872E-003   18299.14  <-- SCF
+      2  -7.92026203E+003                    1.15792413E-004   18388.92  <-- SCF
+      3  -7.92026071E+003                   -1.32266303E-004   18469.23  <-- SCF
+      4  -7.92025579E+003                   -4.91508871E-004   18548.41  <-- SCF
+      5  -7.92025498E+003                   -8.14538560E-005   18622.22  <-- SCF
+      6  -7.92025477E+003                   -2.10805131E-005   18699.56  <-- SCF
+      7  -7.92025477E+003                    3.83889633E-007   18741.53  <-- SCF
+      8  -7.92025478E+003                    5.47365348E-007   18779.06  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.254776790     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.02966             -0.01769             -0.00614         *
+ * O               2      0.00049              0.03453             -0.00614         *
+ * O               3     -0.03015             -0.01684             -0.00614         *
+ * O               4     -0.02966              0.01769              0.00614         *
+ * O               5     -0.00049             -0.03453              0.00614         *
+ * O               6      0.03015              0.01684              0.00614         *
+ * Ti              1     -0.00000              0.00000             -0.01192         *
+ * Ti              2      0.00000             -0.00000              0.01192         *
+ * Co              1      0.00000             -0.00000              0.06781         *
+ * Co              2     -0.00000              0.00000             -0.06781         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.208875      0.000000      0.000000  *
+ *  y      0.000000     -0.208875     -0.000000  *
+ *  z      0.000000     -0.000000      0.339354  *
+ *                                               *
+ *  Pressure:    0.0261                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.022810 |    -7920.253565 | <-- min LBFGS
+ | trial step |    1.000000 |    0.013999 |    -7920.254298 | <-- min LBFGS
+ |  line step |    2.588869 |    0.000396 |    -7920.254766 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     7 with enthalpy= -7.92025477E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   1.200828E-004 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   6.781280E-002 |   3.000000E-002 |       eV/A | No  | <-- LBFGS
+ |  |dR|max  |   2.715675E-003 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   3.393542E-001 |   5.000000E-002 |        GPa | No  | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          8 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.019832 |    -7920.254766 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         8 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8964311    -0.0000000     4.5343589        1.446190168  -0.000000000   0.461894427
+    -1.4482156     2.5083829     4.5343589       -0.723095084   1.252437424   0.461894427
+    -1.4482156    -2.5083829     4.5343589       -0.723095084  -1.252437424   0.461894427
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.380495          alpha =   55.575734
+                    b =      5.380495          beta  =   55.575734
+                    c =      5.380495          gamma =   55.575734
+ 
+                Current cell volume =            98.831227 A**3
+                            density =             3.133220 amu/A**3
+                                    =             5.202834 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940400   0.751076   1.439387   x
+            x  O                 2         1.439387  -0.940400   0.751076   x
+            x  O                 3         0.751076   1.439387  -0.940400   x
+            x  O                 4         0.940400  -0.751076  -1.439387   x
+            x  O                 5        -1.439387   0.940400  -0.751076   x
+            x  O                 6        -0.751076  -1.439387   0.940400   x
+            x  Ti                1        -1.855546   1.144454   1.144454   x
+            x  Ti                2         1.855546  -1.144454  -1.144454   x
+            x  Co                1        -0.656414   0.343586   0.343586   x
+            x  Co                2         0.656414  -0.343586  -0.343586   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.92023392E+003                                      18835.23  <-- SCF
+      1  -7.92025844E+003                    2.45148925E-003   18889.64  <-- SCF
+      2  -7.92025904E+003                    5.99933829E-005   18976.69  <-- SCF
+      3  -7.92025734E+003                   -1.69902309E-004   19056.55  <-- SCF
+      4  -7.92025607E+003                   -1.27358458E-004   19137.77  <-- SCF
+      5  -7.92025553E+003                   -5.36781491E-005   19214.94  <-- SCF
+      6  -7.92025543E+003                   -9.39233175E-006   19289.58  <-- SCF
+      7  -7.92025543E+003                   -6.08562168E-008   19326.86  <-- SCF
+      8  -7.92025544E+003                    2.42616516E-007   19363.91  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.255436399     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1      0.01248             -0.00860             -0.00255         *
+ * O               2      0.00121              0.01511             -0.00255         *
+ * O               3     -0.01369             -0.00651             -0.00255         *
+ * O               4     -0.01248              0.00860              0.00255         *
+ * O               5     -0.00121             -0.01511              0.00255         *
+ * O               6      0.01369              0.00651              0.00255         *
+ * Ti              1     -0.00000              0.00000             -0.00733         *
+ * Ti              2      0.00000             -0.00000              0.00733         *
+ * Co              1      0.00000             -0.00000              0.03739         *
+ * Co              2     -0.00000              0.00000             -0.03739         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.113562      0.000000      0.000000  *
+ *  y      0.000000     -0.113562     -0.000000  *
+ *  z      0.000000     -0.000000      0.146941  *
+ *                                               *
+ *  Pressure:    0.0267                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.019832 |    -7920.254766 | <-- min LBFGS
+ | trial step |    1.000000 |    0.009744 |    -7920.255423 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: improving iteration         8 with line minimization (lambda=  1.965917)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8979353    -0.0000000     4.5284203        1.445439533  -0.000000000   0.462500159
+    -1.4489676     2.5096856     4.5284203       -0.722719767   1.251787355   0.462500159
+    -1.4489676    -2.5096856     4.5284203       -0.722719767  -1.251787355   0.462500159
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.376302          alpha =   55.654229
+                    b =      5.376302          beta  =   55.654229
+                    c =      5.376302          gamma =   55.654229
+ 
+                Current cell volume =            98.804329 A**3
+                            density =             3.134073 amu/A**3
+                                    =             5.204251 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940233   0.750876   1.439432   x
+            x  O                 2         1.439432  -0.940233   0.750876   x
+            x  O                 3         0.750876   1.439432  -0.940233   x
+            x  O                 4         0.940233  -0.750876  -1.439432   x
+            x  O                 5        -1.439432   0.940233  -0.750876   x
+            x  O                 6        -0.750876  -1.439432   0.940233   x
+            x  Ti                1        -1.855585   1.144415   1.144415   x
+            x  Ti                2         1.855585  -1.144415  -1.144415   x
+            x  Co                1        -0.656265   0.343735   0.343735   x
+            x  Co                2         0.656265  -0.343735  -0.343735   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.92023557E+003                                      19419.92  <-- SCF
+      1  -7.92025850E+003                    2.29278985E-003   19473.69  <-- SCF
+      2  -7.92025909E+003                    5.90399067E-005   19560.20  <-- SCF
+      3  -7.92025778E+003                   -1.30571637E-004   19639.70  <-- SCF
+      4  -7.92025623E+003                   -1.55058024E-004   19719.44  <-- SCF
+      5  -7.92025578E+003                   -4.54057522E-005   19796.66  <-- SCF
+      6  -7.92025568E+003                   -9.80703263E-006   19870.98  <-- SCF
+      7  -7.92025568E+003                   -1.76024499E-008   19908.41  <-- SCF
+      8  -7.92025568E+003                    2.68298304E-007   19945.66  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.255684523     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1     -0.00122             -0.00158             -0.00156         *
+ * O               2      0.00198             -0.00026             -0.00156         *
+ * O               3     -0.00076              0.00184             -0.00156         *
+ * O               4      0.00122              0.00158              0.00156         *
+ * O               5     -0.00198              0.00026              0.00156         *
+ * O               6      0.00076             -0.00184              0.00156         *
+ * Ti              1     -0.00000              0.00000             -0.00275         *
+ * Ti              2      0.00000             -0.00000              0.00275         *
+ * Co              1      0.00000             -0.00000              0.01008         *
+ * Co              2     -0.00000              0.00000             -0.01008         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.003055      0.000000     -0.000000  *
+ *  y      0.000000     -0.003055     -0.000000  *
+ *  z     -0.000000     -0.000000     -0.012089  *
+ *                                               *
+ *  Pressure:    0.0061                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.019832 |    -7920.254766 | <-- min LBFGS
+ | trial step |    1.000000 |    0.009744 |    -7920.255423 | <-- min LBFGS
+ |  line step |    1.965917 |    0.000809 |    -7920.255654 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     8 with enthalpy= -7.92025565E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   8.882294E-005 |   1.000000E-005 |         eV | No  | <-- LBFGS
+ |  |F|max   |   1.008255E-002 |   3.000000E-002 |       eV/A | Yes | <-- LBFGS
+ |  |dR|max  |   4.128568E-003 |   1.000000E-003 |          A | No  | <-- LBFGS
+ |   Smax    |   1.208931E-002 |   5.000000E-002 |        GPa | Yes | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+
+================================================================================
+ Starting LBFGS iteration          9 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.002734 |    -7920.255654 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+
+--------------------------------------------------------------------------------
+ LBFGS: starting iteration         9 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8980344    -0.0000000     4.5282609        1.445390074  -0.000000000   0.462516438
+    -1.4490172     2.5097714     4.5282609       -0.722695037   1.251744522   0.462516438
+    -1.4490172    -2.5097714     4.5282609       -0.722695037  -1.251744522   0.462516438
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.376221          alpha =   55.657207
+                    b =      5.376221          beta  =   55.657207
+                    c =      5.376221          gamma =   55.657207
+ 
+                Current cell volume =            98.807614 A**3
+                            density =             3.133969 amu/A**3
+                                    =             5.204078 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940327   0.750894   1.439495   x
+            x  O                 2         1.439495  -0.940327   0.750894   x
+            x  O                 3         0.750894   1.439495  -0.940327   x
+            x  O                 4         0.940327  -0.750894  -1.439495   x
+            x  O                 5        -1.439495   0.940327  -0.750894   x
+            x  O                 6        -0.750894  -1.439495   0.940327   x
+            x  Ti                1        -1.855604   1.144396   1.144396   x
+            x  Ti                2         1.855604  -1.144396  -1.144396   x
+            x  Co                1        -0.656193   0.343807   0.343807   x
+            x  Co                2         0.656193  -0.343807  -0.343807   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy                           Energy gain       Timer   <-- SCF
+                                               per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -7.92025287E+003                                      20001.97  <-- SCF
+      1  -7.92025590E+003                    3.02062523E-004   20056.67  <-- SCF
+      2  -7.92025594E+003                    4.54547444E-006   20120.78  <-- SCF
+      3  -7.92025588E+003                   -6.31455298E-006   20199.02  <-- SCF
+      4  -7.92025573E+003                   -1.52008182E-005   20270.67  <-- SCF
+      5  -7.92025570E+003                   -2.37560730E-006   20318.02  <-- SCF
+      6  -7.92025570E+003                    1.00666524E-008   20356.75  <-- SCF
+      7  -7.92025571E+003                    4.00739261E-007   20395.48  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy =  -7920.255705849     eV
+(energy not corrected for finite basis set)
+ 
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1     -0.00331             -0.00209             -0.00354         *
+ * O               2      0.00346             -0.00182             -0.00354         *
+ * O               3     -0.00015              0.00391             -0.00354         *
+ * O               4      0.00331              0.00209              0.00354         *
+ * O               5     -0.00346              0.00182              0.00354         *
+ * O               6      0.00015             -0.00391              0.00354         *
+ * Ti              1     -0.00000              0.00000             -0.00290         *
+ * Ti              2      0.00000             -0.00000              0.00290         *
+ * Co              1      0.00000             -0.00000              0.00058         *
+ * Co              2     -0.00000              0.00000             -0.00058         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.000882     -0.000000      0.000000  *
+ *  y     -0.000000     -0.000882     -0.000000  *
+ *  z      0.000000     -0.000000     -0.002877  *
+ *                                               *
+ *  Pressure:    0.0015                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |    Step    |   lambda    |   F.delta'  |    enthalpy     | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+ |  previous  |    0.000000 |    0.002734 |    -7920.255654 | <-- min LBFGS
+ | trial step |    1.000000 |    0.001400 |    -7920.255676 | <-- min LBFGS
+ +------------+-------------+-------------+-----------------+ <-- min LBFGS
+  
+ LBFGS: finished iteration     9 with enthalpy= -7.92025568E+003 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+ |  dE/ion   |   2.221525E-006 |   1.000000E-005 |         eV | Yes | <-- LBFGS
+ |  |F|max   |   5.280657E-003 |   3.000000E-002 |       eV/A | Yes | <-- LBFGS
+ |  |dR|max  |   9.701774E-004 |   1.000000E-003 |          A | Yes | <-- LBFGS
+ |   Smax    |   2.876823E-003 |   5.000000E-002 |        GPa | Yes | <-- LBFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- LBFGS
+  
+ LBFGS: Geometry optimization completed successfully.
+
+================================================================================
+ LBFGS: Final Configuration:
+================================================================================
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+     2.8980344    -0.0000000     4.5282609        1.445390074  -0.000000000   0.462516438
+    -1.4490172     2.5097714     4.5282609       -0.722695037   1.251744522   0.462516438
+    -1.4490172    -2.5097714     4.5282609       -0.722695037  -1.251744522   0.462516438
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =      5.376221          alpha =   55.657207
+                    b =      5.376221          beta  =   55.657207
+                    c =      5.376221          gamma =   55.657207
+ 
+                Current cell volume =            98.807614 A**3
+                            density =             3.133969 amu/A**3
+                                    =             5.204078 g/cm^3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element         Atom        Fractional coordinates of atoms  x
+            x                 Number           u          v          w      x
+            x---------------------------------------------------------------x
+            x  O                 1        -0.940327   0.750894   1.439495   x
+            x  O                 2         1.439495  -0.940327   0.750894   x
+            x  O                 3         0.750894   1.439495  -0.940327   x
+            x  O                 4         0.940327  -0.750894  -1.439495   x
+            x  O                 5        -1.439495   0.940327  -0.750894   x
+            x  O                 6        -0.750894  -1.439495   0.940327   x
+            x  Ti                1        -1.855604   1.144396   1.144396   x
+            x  Ti                2         1.855604  -1.144396  -1.144396   x
+            x  Co                1        -0.656193   0.343807   0.343807   x
+            x  Co                2         0.656193  -0.343807  -0.343807   x
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+ LBFGS: Final Enthalpy     = -7.92025568E+003 eV
+ LBFGS: Final <frequency>  =     568.99146 cm-1
+ LBFGS: Final bulk modulus =     218.73386 GPa
+ 
+ ******************************** Symmetrised Forces ********************************
+ *                                                                                  *
+ *                           Cartesian components (eV/A)                            *
+ * -------------------------------------------------------------------------------- *
+ *                         x                    y                    z              *
+ *                                                                                  *
+ * O               1     -0.00331             -0.00209             -0.00354         *
+ * O               2      0.00346             -0.00182             -0.00354         *
+ * O               3     -0.00015              0.00391             -0.00354         *
+ * O               4      0.00331              0.00209              0.00354         *
+ * O               5     -0.00346              0.00182              0.00354         *
+ * O               6      0.00015             -0.00391              0.00354         *
+ * Ti              1     -0.00000              0.00000             -0.00290         *
+ * Ti              2      0.00000             -0.00000              0.00290         *
+ * Co              1      0.00000             -0.00000              0.00058         *
+ * Co              2     -0.00000              0.00000             -0.00058         *
+ *                                                                                  *
+ ************************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.000882     -0.000000      0.000000  *
+ *  y     -0.000000     -0.000882     -0.000000  *
+ *  z      0.000000     -0.000000     -0.002877  *
+ *                                               *
+ *  Pressure:    0.0015                          *
+ *                                               *
+ *************************************************
+
+Writing analysis data to TiCoO3.castep_bin
+
+Writing model to TiCoO3.check
+ 
+ A BibTeX formatted list of references used in this run has been written to 
+ TiCoO3.bib
+ 
+Initialisation time =      4.00 s
+Calculation time    =  20439.67 s
+Finalisation time   =      2.09 s
+Total time          =  20445.77 s
+  
+Overall parallel efficiency rating: Excellent (99%)                             
+  
+Data was distributed by:-
+k-point (8-way); efficiency rating: Ideal (100%)                                

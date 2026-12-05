@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="latin1"?>
+<!DOCTYPE XSD []>
+<XSD Version="20.1" WrittenBy="Materials Studio 20.1">
+	<AtomisticTreeRoot ID="1" NumProperties="62" NumChildren="1">
+		<Property Name="AngleAxisType" DefinedOn="AngleBetweenPlanesBender" Type="Enumerated"/>
+		<Property Name="AngleEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BeadDocumentID" DefinedOn="MesoMoleculeSet" Type="String"/>
+		<Property Name="BendBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BendTorsionBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="EFGAsymmetry" DefinedOn="Atom" Type="Double"/>
+		<Property Name="EFGQuadrupolarCoupling" DefinedOn="Atom" Type="Double"/>
+		<Property Name="ElectrostaticEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="FaceMillerIndex" DefinedOn="GrowthFace" Type="MillerIndex"/>
+		<Property Name="FacetTransparency" DefinedOn="GrowthFace" Type="Float"/>
+		<Property Name="FermiLevel" DefinedOn="ScalarFieldBase" Type="Double"/>
+		<Property Name="Force" DefinedOn="Matter" Type="CoDirection"/>
+		<Property Name="FrameFilter" DefinedOn="Trajectory" Type="String"/>
+		<Property Name="HarmonicForceConstant" DefinedOn="HarmonicRestraint" Type="Double"/>
+		<Property Name="HarmonicMinimum" DefinedOn="HarmonicRestraint" Type="Double"/>
+		<Property Name="HydrogenBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ImportOrder" DefinedOn="Bondable" Type="UnsignedInteger"/>
+		<Property Name="InversionEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="IsBackboneAtom" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsChiralCenter" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsOutOfPlane" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsRepeatArrowVisible" DefinedOn="ElectrodeWire" Type="Boolean"/>
+		<Property Name="KineticEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="LineExtentPadding" DefinedOn="BestFitLineMonitor" Type="Double"/>
+		<Property Name="LinkageGroupName" DefinedOn="Linkage" Type="String"/>
+		<Property Name="ListIdentifier" DefinedOn="PropertyList" Type="String"/>
+		<Property Name="NMRShielding" DefinedOn="Atom" Type="Double"/>
+		<Property Name="NonBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="NormalMode" DefinedOn="Bondable" Type="Direction"/>
+		<Property Name="NormalModeFrequency" DefinedOn="Bondable" Type="Double"/>
+		<Property Name="NumScanSteps" DefinedOn="LinearScan" Type="UnsignedInteger"/>
+		<Property Name="OrbitalCutoffRadius" DefinedOn="Bondable" Type="Double"/>
+		<Property Name="PlaneExtentPadding" DefinedOn="BestFitPlaneMonitor" Type="Double"/>
+		<Property Name="PotentialEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="QuantizationValue" DefinedOn="ScalarFieldBase" Type="Double"/>
+		<Property Name="RelativeVelocity" DefinedOn="Matter" Type="Direction"/>
+		<Property Name="RepeatArrowScale" DefinedOn="ElectrodeWire" Type="Float"/>
+		<Property Name="RestraintEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ScanEnd" DefinedOn="LinearScan" Type="Double"/>
+		<Property Name="ScanStart" DefinedOn="LinearScan" Type="Double"/>
+		<Property Name="SeparatedStretchStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ServerDipoleMoment" DefinedOn="MatterGroupProperties" Type="Direction"/>
+		<Property Name="SimulationStep" DefinedOn="Trajectory" Type="Integer"/>
+		<Property Name="SpinQuantizationDirection" DefinedOn="Atom" Type="Direction"/>
+		<Property Name="Stiffness" DefinedOn="SymmetryMatterHessian" Type="Matrix6x6"/>
+		<Property Name="StretchBendStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="StretchStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="StretchTorsionStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="Temperature" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ThreeBodyNonBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionBendBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TotalEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="Units" DefinedOn="ScalarFieldBase" Type="String"/>
+		<Property Name="ValenceCrossTermEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ValenceDiagonalEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="VanDerWaalsEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="_ServerAtomNames" DefinedOn="IndexProvider" Type="String"/>
+		<Property Name="_Stress" DefinedOn="MatterSymmetrySystem" Type="Matrix"/>
+		<Property Name="_TrajectoryStress" DefinedOn="MatterSymmetrySystem" Type="Matrix"/>
+		<SymmetrySystem ID="2" HasProperties="1" Mapping="3" Children="4,5,6,7,8,9" Normalized="1" Name="Co3O4" XYZ="-3.33066907387547e-016,-5.04787213580275e-032,-2.22044604925031e-016" OverspecificationTolerance="0.200000002980232" HasSymmetryHistory="1">
+			<Properties _Stress="0.000200697345871755,-6.6899115290585e-005,-6.68991152905848e-005,-6.6899115290585e-005,0.000200697345871755,-6.6899115290585e-005,-6.68991152905848e-005,-6.6899115290585e-005,0.000200697345871755"/>
+			<MappingSet ID="10" SymmetryDefinition="7" ActiveSystem="2" NumFamilies="4" OwnsTotalConstraintMapping="1" TotalConstraintMapping="3">
+				<MappingFamily ID="11" NumImageMappings="0">
+					<IdentityMapping ID="12" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" DefectObjects="7,13,8" NumDefects="3">
+						<SpaceGroup ID="7" Parent="2" Children="13" DisplayStyle="Solid" XYZ="9.32627645111596e-016,2.33156911277898e-015,1.39894146766739e-015" AVector="-4.88498130835069e-015,4.06714266101287,4.06714266101287" BVector="4.06714266101287,0,4.06714266101287" CVector="4.06714266101287,4.06714266101287,0" Color="255,255,255,255" OrientationBase="C along Z, B in YZ plane" Centering="3D Primitive-Centered" Lattice="3D cFPrimitive" GroupName=" " Operators="1,0,0,0,0,1,0,0,0,0,1,0:0,1,0,1,1,0,0,0,-1,-1,-1,0:0,0,1,0,-1,-1,-1,0,1,0,0,1:-1,-1,-1,0,0,0,1,1,0,1,0,0:0,0,1,0,1,0,0,0,0,1,0,0:-1,-1,-1,0,0,1,0,1,1,0,0,0:1,0,0,1,0,0,1,0,-1,-1,-1,0:0,1,0,0,-1,-1,-1,0,0,0,1,1:0,1,0,0,0,0,1,0,1,0,0,0:1,0,0,0,-1,-1,-1,0,0,1,0,1:-1,-1,-1,0,1,0,0,1,0,0,1,0:0,0,1,1,0,1,0,0,-1,-1,-1,0:-1,0,0,0.25,0,-1,0,1.25,1,1,1,0.25:0,-1,0,0.25,-1,0,0,0.25,0,0,-1,0.25:0,0,-1,1.25,1,1,1,0.25,0,-1,0,0.25:1,1,1,0.25,0,0,-1,0.25,-1,0,0,1.25:0,0,-1,0.25,-1,0,0,1.25,1,1,1,0.25:1,1,1,0.25,0,-1,0,0.25,0,0,-1,1.25:-1,0,0,0.25,0,0,-1,0.25,0,-1,0,0.25:0,-1,0,1.25,1,1,1,0.25,-1,0,0,0.25:0,-1,0,0.25,0,0,-1,1.25,1,1,1,0.25:-1,0,0,1.25,1,1,1,0.25,0,0,-1,0.25:1,1,1,0.25,-1,0,0,0.25,0,-1,0,1.25:0,0,-1,0.25,0,-1,0,0.25,-1,0,0,0.25:-1,0,0,0.25,0,-1,0,0.25,0,0,-1,0.25:0,-1,0,1.25,-1,0,0,0.25,1,1,1,0.25:0,0,-1,0.25,1,1,1,0.25,-1,0,0,1.25:1,1,1,0.25,0,0,-1,1.25,0,-1,0,0.25:0,0,-1,0.25,-1,0,0,0.25,0,-1,0,0.25:1,1,1,0.25,0,-1,0,1.25,-1,0,0,0.25:-1,0,0,1.25,0,0,-1,0.25,1,1,1,0.25:0,-1,0,0.25,1,1,1,0.25,0,0,-1,1.25:0,-1,0,0.25,0,0,-1,0.25,-1,0,0,0.25:-1,0,0,0.25,1,1,1,0.25,0,-1,0,1.25:1,1,1,0.25,-1,0,0,1.25,0,0,-1,0.25:0,0,-1,1.25,0,-1,0,0.25,1,1,1,0.25:1,0,0,0,0,1,0,1,-1,-1,-1,0:0,1,0,0,1,0,0,0,0,0,1,0:0,0,1,1,-1,-1,-1,0,0,1,0,0:-1,-1,-1,0,0,0,1,0,1,0,0,1:0,0,1,0,1,0,0,1,-1,-1,-1,0:-1,-1,-1,0,0,1,0,0,0,0,1,1:1,0,0,0,0,0,1,0,0,1,0,0:0,1,0,1,-1,-1,-1,0,1,0,0,0:0,1,0,0,0,0,1,1,-1,-1,-1,0:1,0,0,1,-1,-1,-1,0,0,0,1,0:-1,-1,-1,0,1,0,0,0,0,1,0,1:0,0,1,0,0,1,0,0,1,0,0,0" DisplayRange="0,1,0,1,0,1" LineThickness="2" CylinderRadius="0.2" LabelAxes="1" ActiveSystem="2" ITNumber="0" LongName=" " Qualifier=" " SchoenfliesName=" " System=" " Class=" "/>
+						<ReciprocalLattice3D ID="13" Parent="7" XYZ="9.32627645111596e-016,2.33156911277898e-015,1.39894146766739e-015" Visible="0"/>
+						<IndexProvider ID="8" HasProperties="1" Parent="2" Name="CASTEP Indexes" NumTriggerSets="1">
+							<Properties _ServerAtomNames="Co(1)|Co(2)|Co(3)|Co(4)|Co(5)|Co(6)|O(1)|O(2)|O(3)|O(4)|O(5)|O(6)|O(7)|O(8)"/>
+							<MonitorTriggerSet ID="14" Objects="ci(14):4,15,5,3+16,6,7+19" EventMask="13"/>
+						</IndexProvider>
+					</IdentityMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<MappingFamily ID="26" NumImageMappings="11">
+					<IdentityMapping ID="27" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="0,0,0,0.25,0,0,0,0.25,0,0,0,0.25" MappedObjects="4" NumImages="1">
+						<Atom3d ID="4" HasProperties="1" Mapping="27" Parent="2" Name="Co0" UserID="1" DisplayStyle="Ball and Stick" XYZ="0.25,0.25,0.25" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Co">
+							<Properties Force="0,0,0"/>
+						</Atom3d>
+					</IdentityMapping>
+					<ImageMapping ID="28" Element="1,0,0,1,0,1,0,0,0,0,1,0" Constraint="0,0,0,1.25,0,0,0,0.25,0,0,0,0.25" MappedObjects="29" NumImages="1">
+						<Atom3d ID="29" Mapping="28" ImageOf="4" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="30" Element="1,0,0,0,0,1,0,1,0,0,1,0" Constraint="0,0,0,0.25,0,0,0,1.25,0,0,0,0.25" MappedObjects="31" NumImages="1">
+						<Atom3d ID="31" Mapping="30" ImageOf="4" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="32" Element="1,0,0,0,0,1,0,0,0,0,1,1" Constraint="0,0,0,0.25,0,0,0,0.25,0,0,0,1.25" MappedObjects="33" NumImages="1">
+						<Atom3d ID="33" Mapping="32" ImageOf="4" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="34" Element="-1,0,0,0.25,0,-1,0,0.25,1,1,1,-0.75" Constraint="0,0,0,0,0,0,0,0,0,0,0,0" MappedObjects="35" NumImages="1">
+						<Atom3d ID="35" Mapping="34" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="36" Element="-1,0,0,1.25,0,-1,0,0.25,1,1,1,-0.75" Constraint="0,0,0,1,0,0,0,0,0,0,0,0" MappedObjects="37" NumImages="1">
+						<Atom3d ID="37" Mapping="36" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="38" Element="-1,0,0,0.25,0,-1,0,1.25,1,1,1,-0.75" Constraint="0,0,0,0,0,0,0,1,0,0,0,0" MappedObjects="39" NumImages="1">
+						<Atom3d ID="39" Mapping="38" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="40" Element="-1,0,0,1.25,0,-1,0,1.25,1,1,1,-0.75" Constraint="0,0,0,1,0,0,0,1,0,0,0,0" MappedObjects="41" NumImages="1">
+						<Atom3d ID="41" Mapping="40" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="42" Element="-1,0,0,0.25,0,-1,0,0.25,1,1,1,0.25" Constraint="0,0,0,0,0,0,0,0,0,0,0,1" MappedObjects="43" NumImages="1">
+						<Atom3d ID="43" Mapping="42" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="44" Element="-1,0,0,1.25,0,-1,0,0.25,1,1,1,0.25" Constraint="0,0,0,1,0,0,0,0,0,0,0,1" MappedObjects="45" NumImages="1">
+						<Atom3d ID="45" Mapping="44" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="46" Element="-1,0,0,0.25,0,-1,0,1.25,1,1,1,0.25" Constraint="0,0,0,0,0,0,0,1,0,0,0,1" MappedObjects="15" NumImages="1">
+						<Atom3d ID="15" Mapping="46" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="47" Element="-1,0,0,1.25,0,-1,0,1.25,1,1,1,0.25" Constraint="0,0,0,1,0,0,0,1,0,0,0,1" MappedObjects="48" NumImages="1">
+						<Atom3d ID="48" Mapping="47" ImageOf="4"/>
+					</ImageMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<MappingFamily ID="49" NumImageMappings="18">
+					<IdentityMapping ID="50" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="0,0,0,1.125,0,0,0,-0.375,0,0,0,0.625" MappedObjects="5" NumImages="1">
+						<Atom3d ID="5" HasProperties="1" Mapping="50" Parent="2" Name="Co1" UserID="2" DisplayStyle="Ball and Stick" XYZ="1.125,-0.375,0.625" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Co" Visible="0">
+							<Properties Force="0,0,0"/>
+						</Atom3d>
+					</IdentityMapping>
+					<ImageMapping ID="51" Element="1,0,0,0,0,1,0,1,0,0,1,-1" Constraint="0,0,0,1.125,0,0,0,0.625,0,0,0,-0.375" MappedObjects="52" NumImages="1">
+						<Atom3d ID="52" Mapping="51" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="53" Element="1,0,0,-1,0,1,0,1,0,0,1,0" Constraint="0,0,0,0.125,0,0,0,0.625,0,0,0,0.625" MappedObjects="54" NumImages="1">
+						<Atom3d ID="54" Mapping="53" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="55" Element="1,0,0,0,0,1,0,1,0,0,1,0" Constraint="0,0,0,1.125,0,0,0,0.625,0,0,0,0.625" MappedObjects="56" NumImages="1">
+						<Atom3d ID="56" Mapping="55" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="57" Element="0,1,0,1,1,0,0,0,-1,-1,-1,0" Constraint="0,0,0,0.625,0,0,0,1.125,0,0,0,-1.375" MappedObjects="16" NumImages="1">
+						<Atom3d ID="16" Mapping="57" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="58" Element="0,1,0,1,1,0,0,0,-1,-1,-1,1" Constraint="0,0,0,0.625,0,0,0,1.125,0,0,0,-0.375" MappedObjects="59" NumImages="1">
+						<Atom3d ID="59" Mapping="58" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="60" Element="0,1,0,1,1,0,0,-1,-1,-1,-1,2" Constraint="0,0,0,0.625,0,0,0,0.125,0,0,0,0.625" MappedObjects="61" NumImages="1">
+						<Atom3d ID="61" Mapping="60" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="62" Element="0,1,0,0,1,0,0,0,-1,-1,-1,2" Constraint="0,0,0,-0.375,0,0,0,1.125,0,0,0,0.625" MappedObjects="63" NumImages="1">
+						<Atom3d ID="63" Mapping="62" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="64" Element="0,1,0,1,1,0,0,0,-1,-1,-1,2" Constraint="0,0,0,0.625,0,0,0,1.125,0,0,0,0.625" MappedObjects="65" NumImages="1">
+						<Atom3d ID="65" Mapping="64" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="66" Element="0,0,1,0,-1,-1,-1,2,1,0,0,-1" Constraint="0,0,0,0.625,0,0,0,0.625,0,0,0,0.125" MappedObjects="67" NumImages="1">
+						<Atom3d ID="67" Mapping="66" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="68" Element="0,0,1,0,-1,-1,-1,1,1,0,0,0" Constraint="0,0,0,0.625,0,0,0,-0.375,0,0,0,1.125" MappedObjects="69" NumImages="1">
+						<Atom3d ID="69" Mapping="68" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="70" Element="0,0,1,-1,-1,-1,-1,2,1,0,0,0" Constraint="0,0,0,-0.375,0,0,0,0.625,0,0,0,1.125" MappedObjects="71" NumImages="1">
+						<Atom3d ID="71" Mapping="70" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="72" Element="0,0,1,0,-1,-1,-1,2,1,0,0,0" Constraint="0,0,0,0.625,0,0,0,0.625,0,0,0,1.125" MappedObjects="73" NumImages="1">
+						<Atom3d ID="73" Mapping="72" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="74" Element="0,0,1,0,-1,-1,-1,0,1,0,0,1" Constraint="0,0,0,0.625,0,0,0,-1.375,0,0,0,2.125" MappedObjects="17" NumImages="1">
+						<Atom3d ID="17" Mapping="74" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="75" Element="-1,-1,-1,2,0,0,1,0,0,1,0,0" Constraint="0,0,0,0.625,0,0,0,0.625,0,0,0,-0.375" MappedObjects="76" NumImages="1">
+						<Atom3d ID="76" Mapping="75" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="77" Element="-1,-1,-1,0,0,0,1,1,0,1,0,0" Constraint="0,0,0,-1.375,0,0,0,1.625,0,0,0,-0.375" MappedObjects="18" NumImages="1">
+						<Atom3d ID="18" Mapping="77" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="78" Element="-1,-1,-1,2,0,0,1,-1,0,1,0,1" Constraint="0,0,0,0.625,0,0,0,-0.375,0,0,0,0.625" MappedObjects="79" NumImages="1">
+						<Atom3d ID="79" Mapping="78" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="80" Element="-1,-1,-1,1,0,0,1,0,0,1,0,1" Constraint="0,0,0,-0.375,0,0,0,0.625,0,0,0,0.625" MappedObjects="81" NumImages="1">
+						<Atom3d ID="81" Mapping="80" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="82" Element="-1,-1,-1,2,0,0,1,0,0,1,0,1" Constraint="0,0,0,0.625,0,0,0,0.625,0,0,0,0.625" MappedObjects="83" NumImages="1">
+						<Atom3d ID="83" Mapping="82" ImageOf="5"/>
+					</ImageMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<MappingFamily ID="84" NumImageMappings="37">
+					<IdentityMapping ID="85" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="0,0,-0.333333333333333,0,0,0,-0.333333333333333,1,0,0,1,0" MappedObjects="6" NumImages="1">
+						<Atom3d ID="6" HasProperties="1" Mapping="85" Parent="2" Name="O24" UserID="3" DisplayStyle="Ball and Stick" XYZ="-0.13494980500314,0.865050194996861,0.40484941500942" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="O" Visible="0">
+							<Properties Force="-3.33066907387547e-016,-3.05311331771918e-016,-0.399580476058026"/>
+						</Atom3d>
+					</IdentityMapping>
+					<ImageMapping ID="86" Element="1,0,0,1,0,1,0,0,0,0,1,-1" Constraint="0,0,-0.333333333333333,0.666666666666667,0,0,-0.333333333333333,0.666666666666667,0,0,1,0" MappedObjects="87" NumImages="1">
+						<Atom3d ID="87" Mapping="86" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="88" Element="1,0,0,1,0,1,0,-1,0,0,1,0" Constraint="0,0,-0.333333333333333,1,0,0,-0.333333333333333,0,0,0,1,0" MappedObjects="89" NumImages="1">
+						<Atom3d ID="89" Mapping="88" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="90" Element="1,0,0,1,0,1,0,0,0,0,1,0" Constraint="0,0,-0.333333333333333,1,0,0,-0.333333333333333,1,0,0,1,0" MappedObjects="91" NumImages="1">
+						<Atom3d ID="91" Mapping="90" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="92" Element="0,1,0,1,1,0,0,0,-1,-1,-1,0" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,1.666666666666667,0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,-1.333333333333333" MappedObjects="19" NumImages="1">
+						<Atom3d ID="19" Mapping="92" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="93" Element="0,1,0,0,1,0,0,1,-1,-1,-1,1" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,-0.666666666666667" MappedObjects="94" NumImages="1">
+						<Atom3d ID="94" Mapping="93" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="95" Element="0,1,0,0,1,0,0,0,-1,-1,-1,2" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,-0.666666666666667,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333" MappedObjects="96" NumImages="1">
+						<Atom3d ID="96" Mapping="95" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="97" Element="0,1,0,-1,1,0,0,1,-1,-1,-1,2" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,-0.666666666666667,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333" MappedObjects="98" NumImages="1">
+						<Atom3d ID="98" Mapping="97" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="99" Element="0,1,0,0,1,0,0,1,-1,-1,-1,2" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,0,0.333333333333333,0.333333333333333,0.333333333333333,0,0.333333333333333,0.333333333333333,0.333333333333333,0" MappedObjects="100" NumImages="1">
+						<Atom3d ID="100" Mapping="99" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="101" Element="0,0,1,0,-1,-1,-1,2,1,0,0,0" Constraint="1,0,0,0,-0.333333333333333,0,0,1,-0.333333333333333,0,0,0" MappedObjects="102" NumImages="1">
+						<Atom3d ID="102" Mapping="101" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="103" Element="0,0,1,0,-1,-1,-1,0,1,0,0,1" Constraint="1,0,0,0,-0.333333333333333,0,0,-1,-0.333333333333333,0,0,1" MappedObjects="20" NumImages="1">
+						<Atom3d ID="20" Mapping="103" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="104" Element="0,0,1,0,-1,-1,-1,1,1,0,0,1" Constraint="1,0,0,0,-0.333333333333333,0,0,0,-0.333333333333333,0,0,1" MappedObjects="105" NumImages="1">
+						<Atom3d ID="105" Mapping="104" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="106" Element="0,0,1,-1,-1,-1,-1,2,1,0,0,1" Constraint="1,0,0,0,-0.333333333333333,0,0,0.666666666666667,-0.333333333333333,0,0,0.666666666666667" MappedObjects="107" NumImages="1">
+						<Atom3d ID="107" Mapping="106" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="108" Element="0,0,1,0,-1,-1,-1,2,1,0,0,1" Constraint="1,0,0,0,-0.333333333333333,0,0,1,-0.333333333333333,0,0,1" MappedObjects="109" NumImages="1">
+						<Atom3d ID="109" Mapping="108" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="110" Element="-1,-1,-1,2,0,0,1,0,0,1,0,-1" Constraint="0,-0.333333333333333,0,1,0,1,0,0,0,-0.333333333333333,0,0" MappedObjects="111" NumImages="1">
+						<Atom3d ID="111" Mapping="110" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="112" Element="-1,-1,-1,2,0,0,1,-1,0,1,0,0" Constraint="0,-0.333333333333333,0,0.666666666666667,0,1,0,0,0,-0.333333333333333,0,0.666666666666667" MappedObjects="113" NumImages="1">
+						<Atom3d ID="113" Mapping="112" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="114" Element="-1,-1,-1,1,0,0,1,0,0,1,0,0" Constraint="0,-0.333333333333333,0,0,0,1,0,0,0,-0.333333333333333,0,1" MappedObjects="115" NumImages="1">
+						<Atom3d ID="115" Mapping="114" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="116" Element="-1,-1,-1,2,0,0,1,0,0,1,0,0" Constraint="0,-0.333333333333333,0,1,0,1,0,0,0,-0.333333333333333,0,1" MappedObjects="117" NumImages="1">
+						<Atom3d ID="117" Mapping="116" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="118" Element="-1,-1,-1,0,0,0,1,1,0,1,0,0" Constraint="0,-0.333333333333333,0,-0.666666666666667,0,1,0,0,0,-0.333333333333333,0,1.333333333333333" MappedObjects="21" NumImages="1">
+						<Atom3d ID="21" Mapping="118" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="119" Element="-1,0,0,0.25,0,-1,0,1.25,1,1,1,-0.75" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,0,0.333333333333333,0.333333333333333,0.333333333333333,0,0.333333333333333,0.333333333333333,0.333333333333333,0" MappedObjects="120" NumImages="1">
+						<Atom3d ID="120" Mapping="119" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="121" Element="-1,0,0,1.25,0,-1,0,1.25,1,1,1,-0.75" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,0.666666666666667,0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333" MappedObjects="122" NumImages="1">
+						<Atom3d ID="122" Mapping="121" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="123" Element="-1,0,0,0.25,0,-1,0,2.25,1,1,1,-0.75" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.666666666666667,0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333" MappedObjects="124" NumImages="1">
+						<Atom3d ID="124" Mapping="123" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="125" Element="-1,0,0,0.25,0,-1,0,1.25,1,1,1,0.25" Constraint="0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,-0.333333333333333,0.333333333333333,0.333333333333333,0.333333333333333,0.666666666666667" MappedObjects="22" NumImages="1">
+						<Atom3d ID="22" Mapping="125" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="126" Element="0,-1,0,0.25,-1,0,0,0.25,0,0,-1,0.25" Constraint="0,0,-0.333333333333333,-0.666666666666667,0,0,-0.333333333333333,0.333333333333333,0,0,1,0" MappedObjects="23" NumImages="1">
+						<Atom3d ID="23" Mapping="126" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="127" Element="0,-1,0,1.25,-1,0,0,0.25,0,0,-1,0.25" Constraint="0,0,-0.333333333333333,0.333333333333333,0,0,-0.333333333333333,0.333333333333333,0,0,1,0" MappedObjects="128" NumImages="1">
+						<Atom3d ID="128" Mapping="127" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="129" Element="0,-1,0,2.25,-1,0,0,0.25,0,0,-1,0.25" Constraint="0,0,-0.333333333333333,1.333333333333333,0,0,-0.333333333333333,0.333333333333333,0,0,1,0" MappedObjects="130" NumImages="1">
+						<Atom3d ID="130" Mapping="129" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="131" Element="0,-1,0,1.25,-1,0,0,1.25,0,0,-1,0.25" Constraint="0,0,-0.333333333333333,0.333333333333333,0,0,-0.333333333333333,1.333333333333333,0,0,1,0" MappedObjects="132" NumImages="1">
+						<Atom3d ID="132" Mapping="131" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="133" Element="0,-1,0,1.25,-1,0,0,0.25,0,0,-1,1.25" Constraint="0,0,-0.333333333333333,0.666666666666667,0,0,-0.333333333333333,0.666666666666667,0,0,1,0" MappedObjects="134" NumImages="1">
+						<Atom3d ID="134" Mapping="133" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="135" Element="0,0,-1,1.25,1,1,1,0.25,0,-1,0,0.25" Constraint="1,0,0,0,-0.333333333333333,0,0,1.666666666666667,-0.333333333333333,0,0,-0.333333333333333" MappedObjects="24" NumImages="1">
+						<Atom3d ID="24" Mapping="135" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="136" Element="0,0,-1,0.25,1,1,1,-0.75,0,-1,0,1.25" Constraint="1,0,0,0,-0.333333333333333,0,0,0.333333333333333,-0.333333333333333,0,0,0.333333333333333" MappedObjects="137" NumImages="1">
+						<Atom3d ID="137" Mapping="136" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="138" Element="0,0,-1,1.25,1,1,1,-0.75,0,-1,0,1.25" Constraint="1,0,0,0,-0.333333333333333,0,0,0.666666666666667,-0.333333333333333,0,0,0.666666666666667" MappedObjects="139" NumImages="1">
+						<Atom3d ID="139" Mapping="138" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="140" Element="0,0,-1,0.25,1,1,1,0.25,0,-1,0,1.25" Constraint="1,0,0,0,-0.333333333333333,0,0,1.333333333333333,-0.333333333333333,0,0,0.333333333333333" MappedObjects="141" NumImages="1">
+						<Atom3d ID="141" Mapping="140" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="142" Element="0,0,-1,0.25,1,1,1,-0.75,0,-1,0,2.25" Constraint="1,0,0,0,-0.333333333333333,0,0,0.333333333333333,-0.333333333333333,0,0,1.333333333333333" MappedObjects="143" NumImages="1">
+						<Atom3d ID="143" Mapping="142" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="144" Element="1,1,1,-0.75,0,0,-1,0.25,-1,0,0,0.25" Constraint="0,-0.333333333333333,0,0.333333333333333,0,1,0,0,0,-0.333333333333333,0,0.333333333333333" MappedObjects="145" NumImages="1">
+						<Atom3d ID="145" Mapping="144" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="146" Element="1,1,1,0.25,0,0,-1,0.25,-1,0,0,0.25" Constraint="0,-0.333333333333333,0,1.333333333333333,0,1,0,0,0,-0.333333333333333,0,0.333333333333333" MappedObjects="147" NumImages="1">
+						<Atom3d ID="147" Mapping="146" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="148" Element="1,1,1,-0.75,0,0,-1,1.25,-1,0,0,0.25" Constraint="0,-0.333333333333333,0,0.666666666666667,0,1,0,0,0,-0.333333333333333,0,0.666666666666667" MappedObjects="149" NumImages="1">
+						<Atom3d ID="149" Mapping="148" ImageOf="6"/>
+					</ImageMapping>
+					<ImageMapping ID="150" Element="1,1,1,-0.75,0,0,-1,0.25,-1,0,0,1.25" Constraint="0,-0.333333333333333,0,0.333333333333333,0,1,0,0,0,-0.333333333333333,0,1.333333333333333" MappedObjects="151" NumImages="1">
+						<Atom3d ID="151" Mapping="150" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="152" Element="1,1,1,0.25,0,0,-1,0.25,-1,0,0,1.25" Constraint="0,-0.333333333333333,0,1.333333333333333,0,1,0,0,0,-0.333333333333333,0,1.333333333333333" MappedObjects="25" NumImages="1">
+						<Atom3d ID="25" Mapping="152" ImageOf="6" Visible="0"/>
+					</ImageMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<InfiniteMapping ID="3" Element="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="2,9" NumImages="1">
+					<AtomisticClassicalEnergy ID="9" HasProperties="1" Mapping="3" Parent="2" Name="CASTEP Energy">
+						<Properties TotalEnergy="-224790.299215808"/>
+					</AtomisticClassicalEnergy>
+				</InfiniteMapping>
+			</MappingSet>
+			<ConventionalDefinition ID="153" HasOriginalObjects="1" PrimitiveToConventionalTransform="-1,1,1,0,1,-1,1,0,1,1,-1,0">
+				<SpaceGroup ID="154" NumChildren="1" Name="FD-3M" XYZ="9.32627645111596e-016,2.33156911277898e-015,1.39894146766739e-015" AVector="8.40036303,-4.81469663338249e-015,-1.26198295458199e-015" BVector="5.32907051820075e-015,8.40036303,-1.26198295458199e-015" CVector="1.77635683940025e-015,1.77635683940025e-015,8.40036303" Visible="0" OrientationBase="C along Z, B in YZ plane" Centering="3D Face-Centered" Lattice="3D Cubic" GroupName="FD-3M" Operators="1,0,0,0,0,1,0,0,0,0,1,0:-1,0,0,0,0,-1,0,0.5,0,0,1,0.5:-1,0,0,0.5,0,1,0,0.5,0,0,-1,0:1,0,0,0.5,0,-1,0,0,0,0,-1,0.5:0,0,1,0,1,0,0,0,0,1,0,0:0,0,1,0.5,-1,0,0,0,0,-1,0,0.5:0,0,-1,0,-1,0,0,0.5,0,1,0,0.5:0,0,-1,0.5,1,0,0,0.5,0,-1,0,0:0,1,0,0,0,0,1,0,1,0,0,0:0,-1,0,0.5,0,0,1,0.5,-1,0,0,0:0,1,0,0.5,0,0,-1,0,-1,0,0,0.5:0,-1,0,0,0,0,-1,0.5,1,0,0,0.5:0,1,0,0.75,1,0,0,0.25,0,0,-1,0.75:0,-1,0,0.25,-1,0,0,0.25,0,0,-1,0.25:0,1,0,0.25,-1,0,0,0.75,0,0,1,0.75:0,-1,0,0.75,1,0,0,0.75,0,0,1,0.25:1,0,0,0.75,0,0,1,0.25,0,-1,0,0.75:-1,0,0,0.75,0,0,1,0.75,0,1,0,0.25:-1,0,0,0.25,0,0,-1,0.25,0,-1,0,0.25:1,0,0,0.25,0,0,-1,0.75,0,1,0,0.75:0,0,1,0.75,0,1,0,0.25,-1,0,0,0.75:0,0,1,0.25,0,-1,0,0.75,1,0,0,0.75:0,0,-1,0.75,0,1,0,0.75,1,0,0,0.25:0,0,-1,0.25,0,-1,0,0.25,-1,0,0,0.25:-1,0,0,0.25,0,-1,0,0.25,0,0,-1,0.25:1,0,0,0.25,0,1,0,0.75,0,0,-1,0.75:1,0,0,0.75,0,-1,0,0.75,0,0,1,0.25:-1,0,0,0.75,0,1,0,0.25,0,0,1,0.75:0,0,-1,0.25,-1,0,0,0.25,0,-1,0,0.25:0,0,-1,0.75,1,0,0,0.25,0,1,0,0.75:0,0,1,0.25,1,0,0,0.75,0,-1,0,0.75:0,0,1,0.75,-1,0,0,0.75,0,1,0,0.25:0,-1,0,0.25,0,0,-1,0.25,-1,0,0,0.25:0,1,0,0.75,0,0,-1,0.75,1,0,0,0.25:0,-1,0,0.75,0,0,1,0.25,1,0,0,0.75:0,1,0,0.25,0,0,1,0.75,-1,0,0,0.75:0,-1,0,0.5,-1,0,0,0,0,0,1,0.5:0,1,0,0,1,0,0,0,0,0,1,0:0,-1,0,0,1,0,0,0.5,0,0,-1,0.5:0,1,0,0.5,-1,0,0,0.5,0,0,-1,0:-1,0,0,0.5,0,0,-1,0,0,1,0,0.5:1,0,0,0.5,0,0,-1,0.5,0,-1,0,0:1,0,0,0,0,0,1,0,0,1,0,0:-1,0,0,0,0,0,1,0.5,0,-1,0,0.5:0,0,-1,0.5,0,-1,0,0,1,0,0,0.5:0,0,-1,0,0,1,0,0.5,-1,0,0,0.5:0,0,1,0.5,0,-1,0,0.5,-1,0,0,0:0,0,1,0,0,1,0,0,1,0,0,0:1,0,0,0,0,1,0,0.5,0,0,1,0.5:-1,0,0,0,0,-1,0,1,0,0,1,1:-1,0,0,0.5,0,1,0,1,0,0,-1,0.5:1,0,0,0.5,0,-1,0,0.5,0,0,-1,1:0,0,1,0,1,0,0,0.5,0,1,0,0.5:0,0,1,0.5,-1,0,0,0.5,0,-1,0,1:0,0,-1,0,-1,0,0,1,0,1,0,1:0,0,-1,0.5,1,0,0,1,0,-1,0,0.5:0,1,0,0,0,0,1,0.5,1,0,0,0.5:0,-1,0,0.5,0,0,1,1,-1,0,0,0.5:0,1,0,0.5,0,0,-1,0.5,-1,0,0,1:0,-1,0,0,0,0,-1,1,1,0,0,1:0,1,0,0.75,1,0,0,0.75,0,0,-1,1.25:0,-1,0,0.25,-1,0,0,0.75,0,0,-1,0.75:0,1,0,0.25,-1,0,0,1.25,0,0,1,1.25:0,-1,0,0.75,1,0,0,1.25,0,0,1,0.75:1,0,0,0.75,0,0,1,0.75,0,-1,0,1.25:-1,0,0,0.75,0,0,1,1.25,0,1,0,0.75:-1,0,0,0.25,0,0,-1,0.75,0,-1,0,0.75:1,0,0,0.25,0,0,-1,1.25,0,1,0,1.25:0,0,1,0.75,0,1,0,0.75,-1,0,0,1.25:0,0,1,0.25,0,-1,0,1.25,1,0,0,1.25:0,0,-1,0.75,0,1,0,1.25,1,0,0,0.75:0,0,-1,0.25,0,-1,0,0.75,-1,0,0,0.75:-1,0,0,0.25,0,-1,0,0.75,0,0,-1,0.75:1,0,0,0.25,0,1,0,1.25,0,0,-1,1.25:1,0,0,0.75,0,-1,0,1.25,0,0,1,0.75:-1,0,0,0.75,0,1,0,0.75,0,0,1,1.25:0,0,-1,0.25,-1,0,0,0.75,0,-1,0,0.75:0,0,-1,0.75,1,0,0,0.75,0,1,0,1.25:0,0,1,0.25,1,0,0,1.25,0,-1,0,1.25:0,0,1,0.75,-1,0,0,1.25,0,1,0,0.75:0,-1,0,0.25,0,0,-1,0.75,-1,0,0,0.75:0,1,0,0.75,0,0,-1,1.25,1,0,0,0.75:0,-1,0,0.75,0,0,1,0.75,1,0,0,1.25:0,1,0,0.25,0,0,1,1.25,-1,0,0,1.25:0,-1,0,0.5,-1,0,0,0.5,0,0,1,1:0,1,0,0,1,0,0,0.5,0,0,1,0.5:0,-1,0,0,1,0,0,1,0,0,-1,1:0,1,0,0.5,-1,0,0,1,0,0,-1,0.5:-1,0,0,0.5,0,0,-1,0.5,0,1,0,1:1,0,0,0.5,0,0,-1,1,0,-1,0,0.5:1,0,0,0,0,0,1,0.5,0,1,0,0.5:-1,0,0,0,0,0,1,1,0,-1,0,1:0,0,-1,0.5,0,-1,0,0.5,1,0,0,1:0,0,-1,0,0,1,0,1,-1,0,0,1:0,0,1,0.5,0,-1,0,1,-1,0,0,0.5:0,0,1,0,0,1,0,0.5,1,0,0,0.5:1,0,0,0.5,0,1,0,0,0,0,1,0.5:-1,0,0,0.5,0,-1,0,0.5,0,0,1,1:-1,0,0,1,0,1,0,0.5,0,0,-1,0.5:1,0,0,1,0,-1,0,0,0,0,-1,1:0,0,1,0.5,1,0,0,0,0,1,0,0.5:0,0,1,1,-1,0,0,0,0,-1,0,1:0,0,-1,0.5,-1,0,0,0.5,0,1,0,1:0,0,-1,1,1,0,0,0.5,0,-1,0,0.5:0,1,0,0.5,0,0,1,0,1,0,0,0.5:0,-1,0,1,0,0,1,0.5,-1,0,0,0.5:0,1,0,1,0,0,-1,0,-1,0,0,1:0,-1,0,0.5,0,0,-1,0.5,1,0,0,1:0,1,0,1.25,1,0,0,0.25,0,0,-1,1.25:0,-1,0,0.75,-1,0,0,0.25,0,0,-1,0.75:0,1,0,0.75,-1,0,0,0.75,0,0,1,1.25:0,-1,0,1.25,1,0,0,0.75,0,0,1,0.75:1,0,0,1.25,0,0,1,0.25,0,-1,0,1.25:-1,0,0,1.25,0,0,1,0.75,0,1,0,0.75:-1,0,0,0.75,0,0,-1,0.25,0,-1,0,0.75:1,0,0,0.75,0,0,-1,0.75,0,1,0,1.25:0,0,1,1.25,0,1,0,0.25,-1,0,0,1.25:0,0,1,0.75,0,-1,0,0.75,1,0,0,1.25:0,0,-1,1.25,0,1,0,0.75,1,0,0,0.75:0,0,-1,0.75,0,-1,0,0.25,-1,0,0,0.75:-1,0,0,0.75,0,-1,0,0.25,0,0,-1,0.75:1,0,0,0.75,0,1,0,0.75,0,0,-1,1.25:1,0,0,1.25,0,-1,0,0.75,0,0,1,0.75:-1,0,0,1.25,0,1,0,0.25,0,0,1,1.25:0,0,-1,0.75,-1,0,0,0.25,0,-1,0,0.75:0,0,-1,1.25,1,0,0,0.25,0,1,0,1.25:0,0,1,0.75,1,0,0,0.75,0,-1,0,1.25:0,0,1,1.25,-1,0,0,0.75,0,1,0,0.75:0,-1,0,0.75,0,0,-1,0.25,-1,0,0,0.75:0,1,0,1.25,0,0,-1,0.75,1,0,0,0.75:0,-1,0,1.25,0,0,1,0.25,1,0,0,1.25:0,1,0,0.75,0,0,1,0.75,-1,0,0,1.25:0,-1,0,1,-1,0,0,0,0,0,1,1:0,1,0,0.5,1,0,0,0,0,0,1,0.5:0,-1,0,0.5,1,0,0,0.5,0,0,-1,1:0,1,0,1,-1,0,0,0.5,0,0,-1,0.5:-1,0,0,1,0,0,-1,0,0,1,0,1:1,0,0,1,0,0,-1,0.5,0,-1,0,0.5:1,0,0,0.5,0,0,1,0,0,1,0,0.5:-1,0,0,0.5,0,0,1,0.5,0,-1,0,1:0,0,-1,1,0,-1,0,0,1,0,0,1:0,0,-1,0.5,0,1,0,0.5,-1,0,0,1:0,0,1,1,0,-1,0,0.5,-1,0,0,0.5:0,0,1,0.5,0,1,0,0,1,0,0,0.5:1,0,0,0.5,0,1,0,0.5,0,0,1,0:-1,0,0,0.5,0,-1,0,1,0,0,1,0.5:-1,0,0,1,0,1,0,1,0,0,-1,0:1,0,0,1,0,-1,0,0.5,0,0,-1,0.5:0,0,1,0.5,1,0,0,0.5,0,1,0,0:0,0,1,1,-1,0,0,0.5,0,-1,0,0.5:0,0,-1,0.5,-1,0,0,1,0,1,0,0.5:0,0,-1,1,1,0,0,1,0,-1,0,0:0,1,0,0.5,0,0,1,0.5,1,0,0,0:0,-1,0,1,0,0,1,1,-1,0,0,0:0,1,0,1,0,0,-1,0.5,-1,0,0,0.5:0,-1,0,0.5,0,0,-1,1,1,0,0,0.5:0,1,0,1.25,1,0,0,0.75,0,0,-1,0.75:0,-1,0,0.75,-1,0,0,0.75,0,0,-1,0.25:0,1,0,0.75,-1,0,0,1.25,0,0,1,0.75:0,-1,0,1.25,1,0,0,1.25,0,0,1,0.25:1,0,0,1.25,0,0,1,0.75,0,-1,0,0.75:-1,0,0,1.25,0,0,1,1.25,0,1,0,0.25:-1,0,0,0.75,0,0,-1,0.75,0,-1,0,0.25:1,0,0,0.75,0,0,-1,1.25,0,1,0,0.75:0,0,1,1.25,0,1,0,0.75,-1,0,0,0.75:0,0,1,0.75,0,-1,0,1.25,1,0,0,0.75:0,0,-1,1.25,0,1,0,1.25,1,0,0,0.25:0,0,-1,0.75,0,-1,0,0.75,-1,0,0,0.25:-1,0,0,0.75,0,-1,0,0.75,0,0,-1,0.25:1,0,0,0.75,0,1,0,1.25,0,0,-1,0.75:1,0,0,1.25,0,-1,0,1.25,0,0,1,0.25:-1,0,0,1.25,0,1,0,0.75,0,0,1,0.75:0,0,-1,0.75,-1,0,0,0.75,0,-1,0,0.25:0,0,-1,1.25,1,0,0,0.75,0,1,0,0.75:0,0,1,0.75,1,0,0,1.25,0,-1,0,0.75:0,0,1,1.25,-1,0,0,1.25,0,1,0,0.25:0,-1,0,0.75,0,0,-1,0.75,-1,0,0,0.25:0,1,0,1.25,0,0,-1,1.25,1,0,0,0.25:0,-1,0,1.25,0,0,1,0.75,1,0,0,0.75:0,1,0,0.75,0,0,1,1.25,-1,0,0,0.75:0,-1,0,1,-1,0,0,0.5,0,0,1,0.5:0,1,0,0.5,1,0,0,0.5,0,0,1,0:0,-1,0,0.5,1,0,0,1,0,0,-1,0.5:0,1,0,1,-1,0,0,1,0,0,-1,0:-1,0,0,1,0,0,-1,0.5,0,1,0,0.5:1,0,0,1,0,0,-1,1,0,-1,0,0:1,0,0,0.5,0,0,1,0.5,0,1,0,0:-1,0,0,0.5,0,0,1,1,0,-1,0,0.5:0,0,-1,1,0,-1,0,0.5,1,0,0,0.5:0,0,-1,0.5,0,1,0,1,-1,0,0,0.5:0,0,1,1,0,-1,0,1,-1,0,0,0:0,0,1,0.5,0,1,0,0.5,1,0,0,0" DisplayRange="0,1,0,1,0,1" LineThickness="2" CylinderRadius="0.2" LabelAxes="1" ActiveSystem="0" ITNumber="227" LongName="F 41/D -3 2/M" Qualifier="Origin-1" SchoenfliesName="OH-7" System="Cubic" Class="m -3 m">
+					<ReciprocalLattice3D ID="155" XYZ="9.32627645111596e-016,2.33156911277898e-015,1.39894146766739e-015" Visible="0"/>
+				</SpaceGroup>
+				<SetCollection Objects="ci(56):2+4,81,39,69,63,29,52,83,43,67,65,31,56,76,35,73,59,33,54,79,37,71,61,6,122,107,96,113,137,132,151,91,120,109,94,111,139,134,149,87,22,102,100,117,141,128,147,89,124,105,98,115,143,130,145"/>
+			</ConventionalDefinition>
+		</SymmetrySystem>
+	</AtomisticTreeRoot>
+</XSD>

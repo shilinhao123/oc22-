@@ -1,0 +1,6 @@
+ Job Name                         :  TiO2
+ type of calculation              :  geometry optimization
+ plane wave basis set cut-off     :  500.0000   eV
+ using functional                 :  Perdew Burke Ernzerhof
+
+ Number of iterations             :  0

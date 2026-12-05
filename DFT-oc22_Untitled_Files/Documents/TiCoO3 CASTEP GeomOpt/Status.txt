@@ -1,0 +1,11 @@
+ Job Name                         :  TiCoO3
+ type of calculation              :  geometry optimization
+ plane wave basis set cut-off     :  500.0000   eV
+ using functional                 :  Perdew Burke Ernzerhof
+
+ Number of iterations             :  9
+ Energy                           :  -7.92025565E+003  eV
+ Convergence                      :  8.882294E-005  eV/atom
+ Max. Displacement                :  4.128568E-003  A
+ Max. Force                       :  1.008255E-002  eV/A
+ Max. Stress                      :  1.208931E-002  GPa

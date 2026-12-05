@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="latin1"?>
+<!DOCTYPE XSD []>
+<XSD Version="20.1" WrittenBy="Materials Studio 20.1">
+	<AtomisticTreeRoot ID="1" NumProperties="62" NumChildren="1">
+		<Property Name="AngleAxisType" DefinedOn="AngleBetweenPlanesBender" Type="Enumerated"/>
+		<Property Name="AngleEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BeadDocumentID" DefinedOn="MesoMoleculeSet" Type="String"/>
+		<Property Name="BendBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BendTorsionBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="EFGAsymmetry" DefinedOn="Atom" Type="Double"/>
+		<Property Name="EFGQuadrupolarCoupling" DefinedOn="Atom" Type="Double"/>
+		<Property Name="ElectrostaticEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="FaceMillerIndex" DefinedOn="GrowthFace" Type="MillerIndex"/>
+		<Property Name="FacetTransparency" DefinedOn="GrowthFace" Type="Float"/>
+		<Property Name="FermiLevel" DefinedOn="ScalarFieldBase" Type="Double"/>
+		<Property Name="Force" DefinedOn="Matter" Type="CoDirection"/>
+		<Property Name="FrameFilter" DefinedOn="Trajectory" Type="String"/>
+		<Property Name="HarmonicForceConstant" DefinedOn="HarmonicRestraint" Type="Double"/>
+		<Property Name="HarmonicMinimum" DefinedOn="HarmonicRestraint" Type="Double"/>
+		<Property Name="HydrogenBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ImportOrder" DefinedOn="Bondable" Type="UnsignedInteger"/>
+		<Property Name="InversionEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="IsBackboneAtom" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsChiralCenter" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsOutOfPlane" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsRepeatArrowVisible" DefinedOn="ElectrodeWire" Type="Boolean"/>
+		<Property Name="KineticEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="LineExtentPadding" DefinedOn="BestFitLineMonitor" Type="Double"/>
+		<Property Name="LinkageGroupName" DefinedOn="Linkage" Type="String"/>
+		<Property Name="ListIdentifier" DefinedOn="PropertyList" Type="String"/>
+		<Property Name="NMRShielding" DefinedOn="Atom" Type="Double"/>
+		<Property Name="NonBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="NormalMode" DefinedOn="Bondable" Type="Direction"/>
+		<Property Name="NormalModeFrequency" DefinedOn="Bondable" Type="Double"/>
+		<Property Name="NumScanSteps" DefinedOn="LinearScan" Type="UnsignedInteger"/>
+		<Property Name="OrbitalCutoffRadius" DefinedOn="Bondable" Type="Double"/>
+		<Property Name="PlaneExtentPadding" DefinedOn="BestFitPlaneMonitor" Type="Double"/>
+		<Property Name="PotentialEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="QuantizationValue" DefinedOn="ScalarFieldBase" Type="Double"/>
+		<Property Name="RelativeVelocity" DefinedOn="Matter" Type="Direction"/>
+		<Property Name="RepeatArrowScale" DefinedOn="ElectrodeWire" Type="Float"/>
+		<Property Name="RestraintEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ScanEnd" DefinedOn="LinearScan" Type="Double"/>
+		<Property Name="ScanStart" DefinedOn="LinearScan" Type="Double"/>
+		<Property Name="SeparatedStretchStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ServerDipoleMoment" DefinedOn="MatterGroupProperties" Type="Direction"/>
+		<Property Name="SimulationStep" DefinedOn="Trajectory" Type="Integer"/>
+		<Property Name="SpinQuantizationDirection" DefinedOn="Atom" Type="Direction"/>
+		<Property Name="Stiffness" DefinedOn="SymmetryMatterHessian" Type="Matrix6x6"/>
+		<Property Name="StretchBendStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="StretchStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="StretchTorsionStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="Temperature" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ThreeBodyNonBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionBendBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TotalEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="Units" DefinedOn="ScalarFieldBase" Type="String"/>
+		<Property Name="ValenceCrossTermEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ValenceDiagonalEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="VanDerWaalsEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="_ServerAtomNames" DefinedOn="IndexProvider" Type="String"/>
+		<Property Name="_Stress" DefinedOn="MatterSymmetrySystem" Type="Matrix"/>
+		<Property Name="_TrajectoryStress" DefinedOn="MatterSymmetrySystem" Type="Matrix"/>
+		<SymmetrySystem ID="2" HasProperties="1" Mapping="3" Children="4,5,6,7,8" Normalized="1" Name="TiO2" XYZ="3.33066907387547e-016,6.85109003315152e-017,6.032900371185e-017" OverspecificationTolerance="0.200000002980232" HasSymmetryHistory="1">
+			<Properties _Stress="-0.000325836400711705,0,0,0,-0.000325836400711705,0,0,0,-0.000580476403514411"/>
+			<MappingSet ID="9" SymmetryDefinition="6" ActiveSystem="2" NumFamilies="3" OwnsTotalConstraintMapping="1" TotalConstraintMapping="3">
+				<MappingFamily ID="10" NumImageMappings="0">
+					<IdentityMapping ID="11" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" DefectObjects="6,12,7" NumDefects="3">
+						<SpaceGroup ID="6" Parent="2" Children="12" Name="P42/MNM" XYZ="-1.54985091427307e-015,-3.1879985420743e-016,-1.79129058808236e-016" AVector="4.64311505162006,0,0" BVector="0,4.64311505162006,0" CVector="0,0,2.96563006239069" OrientationBase="C along Z, B in YZ plane" Centering="3D Primitive-Centered" Lattice="3D Tetragonal" GroupName="P42/MNM" Operators="1,0,0,0,0,1,0,0,0,0,1,0:-1,0,0,0,0,-1,0,0,0,0,1,0:0,-1,0,0.5,1,0,0,0.5,0,0,1,0.5:0,1,0,0.5,-1,0,0,0.5,0,0,1,0.5:-1,0,0,0.5,0,1,0,0.5,0,0,-1,0.5:1,0,0,0.5,0,-1,0,0.5,0,0,-1,0.5:0,1,0,0,1,0,0,0,0,0,-1,0:0,-1,0,0,-1,0,0,0,0,0,-1,0:-1,0,0,0,0,-1,0,0,0,0,-1,0:1,0,0,0,0,1,0,0,0,0,-1,0:0,1,0,0.5,-1,0,0,0.5,0,0,-1,0.5:0,-1,0,0.5,1,0,0,0.5,0,0,-1,0.5:1,0,0,0.5,0,-1,0,0.5,0,0,1,0.5:-1,0,0,0.5,0,1,0,0.5,0,0,1,0.5:0,-1,0,0,-1,0,0,0,0,0,1,0:0,1,0,0,1,0,0,0,0,0,1,0" DisplayRange="0,1,0,1,0,1" LineThickness="2" CylinderRadius="0.2" LabelAxes="1" ActiveSystem="2" ITNumber="136" LongName="P 42/M 21/N 2/M" Qualifier="Origin-1" SchoenfliesName="D4H-14" System="Tetragonal" Class="4/m m m"/>
+						<ReciprocalLattice3D ID="12" Parent="6" XYZ="-1.54985091427307e-015,-3.1879985420743e-016,-1.79129058808236e-016" Visible="0"/>
+						<IndexProvider ID="7" HasProperties="1" Parent="2" Name="CASTEP Indexes" NumTriggerSets="1">
+							<Properties _ServerAtomNames="Ti(1)|Ti(2)|O(1)|O(2)|O(3)|O(4)"/>
+							<MonitorTriggerSet ID="13" Objects="4,14,5,15,16,17" EventMask="13"/>
+						</IndexProvider>
+					</IdentityMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<MappingFamily ID="18" NumImageMappings="8">
+					<IdentityMapping ID="19" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="0,0,0,0.5,0,0,0,0.5,0,0,0,0.5" MappedObjects="4" NumImages="1">
+						<Atom3d ID="4" HasProperties="1" Mapping="19" Parent="2" Name="Ti0" UserID="1" DisplayStyle="Ball and Stick" XYZ="0.5,0.5,0.5" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Ti">
+							<Properties Force="0,0,0"/>
+						</Atom3d>
+					</IdentityMapping>
+					<ImageMapping ID="20" Element="0,-1,0,0.5,1,0,0,-0.5,0,0,1,-0.5" Constraint="0,0,0,0,0,0,0,0,0,0,0,0" MappedObjects="21" NumImages="1">
+						<Atom3d ID="21" Mapping="20" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="22" Element="0,-1,0,1.5,1,0,0,-0.5,0,0,1,-0.5" Constraint="0,0,0,1,0,0,0,0,0,0,0,0" MappedObjects="23" NumImages="1">
+						<Atom3d ID="23" Mapping="22" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="24" Element="0,-1,0,0.5,1,0,0,0.5,0,0,1,-0.5" Constraint="0,0,0,0,0,0,0,1,0,0,0,0" MappedObjects="25" NumImages="1">
+						<Atom3d ID="25" Mapping="24" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="26" Element="0,-1,0,1.5,1,0,0,0.5,0,0,1,-0.5" Constraint="0,0,0,1,0,0,0,1,0,0,0,0" MappedObjects="27" NumImages="1">
+						<Atom3d ID="27" Mapping="26" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="28" Element="0,-1,0,0.5,1,0,0,-0.5,0,0,1,0.5" Constraint="0,0,0,0,0,0,0,0,0,0,0,1" MappedObjects="29" NumImages="1">
+						<Atom3d ID="29" Mapping="28" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="30" Element="0,-1,0,1.5,1,0,0,-0.5,0,0,1,0.5" Constraint="0,0,0,1,0,0,0,0,0,0,0,1" MappedObjects="31" NumImages="1">
+						<Atom3d ID="31" Mapping="30" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="32" Element="0,-1,0,0.5,1,0,0,0.5,0,0,1,0.5" Constraint="0,0,0,0,0,0,0,1,0,0,0,1" MappedObjects="14" NumImages="1">
+						<Atom3d ID="14" Mapping="32" ImageOf="4"/>
+					</ImageMapping>
+					<ImageMapping ID="33" Element="0,-1,0,1.5,1,0,0,0.5,0,0,1,0.5" Constraint="0,0,0,1,0,0,0,1,0,0,0,1" MappedObjects="34" NumImages="1">
+						<Atom3d ID="34" Mapping="33" ImageOf="4"/>
+					</ImageMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<MappingFamily ID="35" NumImageMappings="8">
+					<IdentityMapping ID="36" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="0.5,-0.5,0,0.5,-0.5,0.5,0,0.5,0,0,0,0.5" MappedObjects="5" NumImages="1">
+						<Atom3d ID="5" HasProperties="1" Mapping="36" Parent="2" Name="O2" UserID="2" DisplayStyle="Ball and Stick" XYZ="0.194941115264578,0.805058884735422,0.5" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="O">
+							<Properties Force="-0.486738494255069,0.486738494255069,0"/>
+						</Atom3d>
+					</IdentityMapping>
+					<ImageMapping ID="37" Element="-1,0,0,0,0,-1,0,0,0,0,1,0" Constraint="0.5,-0.5,0,-0.5,-0.5,0.5,0,-0.5,0,0,0,0.5" MappedObjects="15" NumImages="1">
+						<Atom3d ID="15" Mapping="37" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="38" Element="-1,0,0,1,0,-1,0,1,0,0,1,0" Constraint="0.5,-0.5,0,0.5,-0.5,0.5,0,0.5,0,0,0,0.5" MappedObjects="39" NumImages="1">
+						<Atom3d ID="39" Mapping="38" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="40" Element="0,-1,0,1.5,1,0,0,0.5,0,0,1,-0.5" Constraint="0.5,0.5,0,0,0.5,0.5,0,0,0,0,0,0" MappedObjects="41" NumImages="1">
+						<Atom3d ID="41" Mapping="40" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="42" Element="0,-1,0,0.5,1,0,0,0.5,0,0,1,0.5" Constraint="0.5,0.5,0,-0.5,0.5,0.5,0,0.5,0,0,0,1" MappedObjects="16" NumImages="1">
+						<Atom3d ID="16" Mapping="42" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="43" Element="0,-1,0,1.5,1,0,0,0.5,0,0,1,0.5" Constraint="0.5,0.5,0,0,0.5,0.5,0,0,0,0,0,1" MappedObjects="44" NumImages="1">
+						<Atom3d ID="44" Mapping="43" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="45" Element="0,1,0,-0.5,-1,0,0,0.5,0,0,1,-0.5" Constraint="0.5,0.5,0,0,0.5,0.5,0,0,0,0,0,0" MappedObjects="46" NumImages="1">
+						<Atom3d ID="46" Mapping="45" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="47" Element="0,1,0,-0.5,-1,0,0,0.5,0,0,1,0.5" Constraint="0.5,0.5,0,0,0.5,0.5,0,0,0,0,0,1" MappedObjects="48" NumImages="1">
+						<Atom3d ID="48" Mapping="47" ImageOf="5"/>
+					</ImageMapping>
+					<ImageMapping ID="49" Element="0,1,0,0.5,-1,0,0,0.5,0,0,1,0.5" Constraint="0.5,0.5,0,0.5,0.5,0.5,0,-0.5,0,0,0,1" MappedObjects="17" NumImages="1">
+						<Atom3d ID="17" Mapping="49" ImageOf="5" Visible="0"/>
+					</ImageMapping>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<InfiniteMapping ID="3" Element="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="2,8" NumImages="1">
+					<AtomisticClassicalEnergy ID="8" HasProperties="1" Mapping="3" Parent="2" Name="CASTEP Energy">
+						<Properties TotalEnergy="-114450.284979549"/>
+					</AtomisticClassicalEnergy>
+				</InfiniteMapping>
+			</MappingSet>
+			<OriginalObjects ID="50">
+				<SetCollection Objects="4,21,5,39,46,41"/>
+			</OriginalObjects>
+		</SymmetrySystem>
+	</AtomisticTreeRoot>
+</XSD>

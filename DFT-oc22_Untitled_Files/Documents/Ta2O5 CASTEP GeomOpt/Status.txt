@@ -1,0 +1,11 @@
+ Job Name                         :  Ta2O5
+ type of calculation              :  geometry optimization
+ plane wave basis set cut-off     :  500.0000   eV
+ using functional                 :  Perdew Burke Ernzerhof
+
+ Number of iterations             :  7
+ Energy                           :  -2.46006612E+003  eV
+ Convergence                      :  2.225030E-005  eV/atom
+ Max. Displacement                :  8.511583E-004  A
+ Max. Force                       :  4.502847E-003  eV/A
+ Max. Stress                      :  8.455724E-002  GPa

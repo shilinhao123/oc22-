@@ -1,0 +1,11 @@
+ Job Name                         :  Co3O4
+ type of calculation              :  geometry optimization
+ plane wave basis set cut-off     :  500.0000   eV
+ using functional                 :  Perdew Burke Ernzerhof
+
+ Number of iterations             :  5
+ Energy                           :  -9.74782997E+003  eV
+ Convergence                      :  2.515927E-005  eV/atom
+ Max. Displacement                :  8.304623E-004  A
+ Max. Force                       :  5.907931E-003  eV/A
+ Max. Stress                      :  4.151202E-002  GPa

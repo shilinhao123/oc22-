@@ -1,0 +1,11 @@
+ Job Name                         :  IrO2
+ type of calculation              :  geometry optimization
+ plane wave basis set cut-off     :  500.0000   eV
+ using functional                 :  Perdew Burke Ernzerhof
+
+ Number of iterations             :  6
+ Energy                           :  -2.85971730E+003  eV
+ Convergence                      :  5.914686E-006  eV/atom
+ Max. Displacement                :  6.368038E-004  A
+ Max. Force                       :  1.806799E-003  eV/A
+ Max. Stress                      :  1.539193E-002  GPa
